@@ -237,14 +237,7 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "LTU",
-  "currentStages": [
-   {
-    "name": "Grupe 2",
-    "playedMatches": 30,
-    "stageId": 338,
-    "totalMatches": 45
-   }
-  ],
+  "currentStages": [],
   "effectiveOrganizerName": "THC Vilnius",
   "endDate": "2026-11-21T00:00:00Z",
   "id": 21,
@@ -253,9 +246,10 @@
   "name": "X Vilnius Championships 2025/26 turnyras",
   "organizerId": 10,
   "organizerName": "THC Vilnius",
-  "playerCount": 13,
+  "playerCount": 10,
   "startDate": "2026-11-21T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Simonas Pleikys"
  },
  {
   "bannerFromSeries": false,
@@ -997,10 +991,11 @@
   "id": 76,
   "level": "Level6",
   "location": "Київ",
-  "name": "Чемпіонат Києва 2026",
+  "name": "Чемпіонат Києва 2026 #1",
   "playerCount": 5,
   "startDate": "2026-11-21T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Anton Umanskyy"
  },
  {
   "bannerFromSeries": false,
@@ -1022,14 +1017,7 @@
   "bannerUrl": "/api/tournaments/78/banner?v=79492ce021a14483ab8355023f97a06b",
   "canEdit": false,
   "canSetScores": false,
-  "currentStages": [
-   {
-    "name": "play-off",
-    "playedMatches": 0,
-    "stageId": 339,
-    "totalMatches": 7
-   }
-  ],
+  "currentStages": [],
   "effectiveOrganizerName": "Valmieras novada GHK",
   "endDate": "2026-11-21T00:00:00Z",
   "id": 78,
@@ -1040,7 +1028,8 @@
   "organizerName": "Valmieras novada GHK",
   "playerCount": 17,
   "startDate": "2026-11-21T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Janis Mikelis Bitmanis"
  },
  {
   "bannerFromSeries": false,
@@ -1068,6 +1057,67 @@
    "weight": 1
   },
   "startDate": "2026-11-24T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "bannerUrl": "/api/tournaments/81/banner?v=8dcde0bd46404fa98c363922d1296710",
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "UKR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Ukrainian Table Hockey Federation",
+  "id": 81,
+  "level": "Level6",
+  "location": "Київ",
+  "name": "Чемпіонат Києва 2026 #2",
+  "playerCount": 4,
+  "startDate": "2026-11-21T00:00:00Z",
+  "status": "Completed",
+  "winnerName": "Anton Umanskyy"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "SLO",
+  "currentStages": [],
+  "effectiveOrganizerName": "Slovenian Table Hockey Federation",
+  "endDate": "2026-11-28T00:00:00Z",
+  "id": 82,
+  "level": "Level4",
+  "location": "Kranj",
+  "name": "Kranj Cup 2026",
+  "playerCount": 6,
+  "startDate": "2026-11-28T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Jærligaen i Bordhockey",
+  "endDate": "2026-11-25T00:00:00Z",
+  "id": 83,
+  "level": "Level5",
+  "location": "Aula, Bygg C, Frøyland Skule., Kvernaland",
+  "name": "Jærliga 2026/27 2026 #17",
+  "organizerId": 3,
+  "organizerName": "Jærligaen i Bordhockey",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#15803d",
+   "hasCustomName": false,
+   "number": 17,
+   "seasonId": 1,
+   "seasonLabel": "2026",
+   "seriesId": 1,
+   "seriesName": "Jærliga 2026/27",
+   "weight": 1
+  },
+  "startDate": "2026-11-25T00:00:00Z",
   "status": "Planned"
  }
 ]
