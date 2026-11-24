@@ -1046,7 +1046,7 @@
   "name": "Bergensliga Autumn 2026 #14",
   "organizerId": 8,
   "organizerName": "Bergensligaen",
-  "playerCount": 0,
+  "playerCount": 7,
   "seriesInfo": {
    "color": "#0f766e",
    "hasCustomName": false,
@@ -1095,6 +1095,7 @@
  },
  {
   "bannerFromSeries": false,
+  "bannerUrl": "/api/tournaments/83/banner?v=5baeadf4a879461395c94fa2e09ae18e",
   "canEdit": false,
   "canSetScores": false,
   "country": "NOR",
