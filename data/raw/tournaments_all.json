@@ -599,7 +599,7 @@
   "name": "Riga Cup 2026",
   "organizerId": 13,
   "organizerName": "Latvian Table Hockey Federation",
-  "playerCount": 75,
+  "playerCount": 82,
   "startDate": "2026-12-05T00:00:00Z",
   "status": "Planned"
  },
@@ -966,7 +966,7 @@
   "name": "Kretsmesterskap Jæren 2026",
   "organizerId": 3,
   "organizerName": "Jærligaen i Bordhockey",
-  "playerCount": 3,
+  "playerCount": 7,
   "seriesInfo": {
    "color": "#15803d",
    "hasCustomName": true,
@@ -1046,7 +1046,7 @@
   "name": "Bergensliga Autumn 2026 #14",
   "organizerId": 8,
   "organizerName": "Bergensligaen",
-  "playerCount": 7,
+  "playerCount": 8,
   "seriesInfo": {
    "color": "#0f766e",
    "hasCustomName": false,
@@ -1058,7 +1058,8 @@
    "weight": 1
   },
   "startDate": "2026-11-24T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Arne Johannes Holmin"
  },
  {
   "bannerFromSeries": false,
@@ -1105,10 +1106,10 @@
   "id": 83,
   "level": "Level5",
   "location": "Aula, Bygg C, Frøyland Skule., Kvernaland",
-  "name": "Jærliga 2026/27 #17",
+  "name": "Jærliga 2026/27 #16",
   "organizerId": 3,
   "organizerName": "Jærligaen i Bordhockey",
-  "playerCount": 7,
+  "playerCount": 9,
   "seriesInfo": {
    "color": "#15803d",
    "hasCustomName": true,

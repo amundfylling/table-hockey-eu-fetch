@@ -1,0 +1,245 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-24T18:13:23.718351Z",
+ "cycles": 1,
+ "divisionRank": 2,
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 350,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "Kamp om 5. plass",
+ "placementBands": [
+  {
+   "endPlace": 4,
+   "size": 2,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 1,
+   "startPlace": 3,
+   "status": "Generated"
+  }
+ ],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 425,
+   "matches": [
+    {
+     "awayOrigin": "A8",
+     "awayPlayerId": 7172,
+     "awayPlayerName": "Valentina Martinez-Eide",
+     "awayScore": 0,
+     "awaySeed": 4,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 1967,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A5",
+     "homePlayerId": 1961,
+     "homePlayerName": "Kanutte Holmin Brunvoll",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 923,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A7",
+     "awayPlayerId": 8038,
+     "awayPlayerName": "Kristine Eide",
+     "awayScore": 0,
+     "awaySeed": 3,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 1968,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A6",
+     "homePlayerId": 2108,
+     "homePlayerName": "Albin Holmin Brunvoll",
+     "homeScore": 1,
+     "homeSeed": 2,
+     "id": 924,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 1,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 350
+  },
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 426,
+   "matches": [
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 2108,
+     "awayPlayerName": "Albin Holmin Brunvoll",
+     "awayScore": 0,
+     "awaySeed": 2,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 1971,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A5",
+     "homePlayerId": 1961,
+     "homePlayerName": "Kanutte Holmin Brunvoll",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 925,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 2,
+   "stageId": 350
+  },
+  {
+   "bandEndPlace": 4,
+   "bandSize": 2,
+   "bandStartPlace": 3,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 427,
+   "matches": [
+    {
+     "awayOrigin": "A8",
+     "awayPlayerId": 7172,
+     "awayPlayerName": "Valentina Martinez-Eide",
+     "awayScore": 0,
+     "awaySeed": 4,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 1972,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A7",
+     "homePlayerId": 8038,
+     "homePlayerName": "Kristine Eide",
+     "homeScore": 1,
+     "homeSeed": 3,
+     "id": 926,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 350
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A5",
+   "playerId": 1961,
+   "playerName": "Kanutte Holmin Brunvoll",
+   "seed": 1
+  },
+  {
+   "originLabel": "A6",
+   "playerId": 2108,
+   "playerName": "Albin Holmin Brunvoll",
+   "seed": 2
+  },
+  {
+   "originLabel": "A7",
+   "playerId": 8038,
+   "playerName": "Kristine Eide",
+   "seed": 3
+  },
+  {
+   "originLabel": "A8",
+   "playerId": 7172,
+   "playerName": "Valentina Martinez-Eide",
+   "seed": 4
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": "Grunnspel",
+   "stageId": 348
+  }
+ ],
+ "tournamentId": 80,
+ "tournamentName": "Bergensliga Autumn 2026 #14",
+ "tournamentStages": [
+  {
+   "id": 348,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspel",
+   "status": "Finished"
+  },
+  {
+   "id": 349,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Sluttspel",
+   "status": "Ongoing"
+  },
+  {
+   "id": 350,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5. plass",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}
