@@ -1,0 +1,272 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-25T18:03:20.286928Z",
+ "cycles": 1,
+ "divisionRank": 3,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 1,
+    "playerIds": [],
+    "stageId": 357,
+    "stageName": "C-mellomspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 6,
+    "stageId": 357,
+    "stageName": "C-mellomspill",
+    "total": 6
+   }
+  ]
+ },
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 358,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "C-sluttspill",
+ "placementBands": [
+  {
+   "endPlace": 4,
+   "size": 2,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 1,
+   "startPlace": 3,
+   "status": "Available"
+  }
+ ],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 434,
+   "matches": [
+    {
+     "awayOrigin": "A4",
+     "awayPlayerId": 6351,
+     "awayPlayerName": "Tollak Nesse Haland",
+     "awayScore": 0,
+     "awaySeed": 4,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 1983,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 3758,
+     "homePlayerName": "Sondre Engelsvoll",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 935,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "Away"
+    },
+    {
+     "awayOrigin": "A3",
+     "awayPlayerId": 8063,
+     "awayPlayerName": "Adam Menyar Abusagfa",
+     "awayScore": 0,
+     "awaySeed": 3,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 1982,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      }
+     ],
+     "homeOrigin": "A2",
+     "homePlayerId": 3793,
+     "homePlayerName": "Olivia Sorstrommen Vestre",
+     "homeScore": 1,
+     "homeSeed": 2,
+     "id": 936,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 1,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 358
+  },
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 435,
+   "matches": [
+    {
+     "awayOrigin": "A2",
+     "awayPlayerId": 3793,
+     "awayPlayerName": "Olivia Sorstrommen Vestre",
+     "awayScore": 0,
+     "awaySeed": 2,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 7,
+       "id": 1989,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 3758,
+     "homePlayerName": "Sondre Engelsvoll",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 937,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 2,
+   "stageId": 358
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A1",
+   "playerId": 3758,
+   "playerName": "Sondre Engelsvoll",
+   "seed": 1
+  },
+  {
+   "originLabel": "A2",
+   "playerId": 3793,
+   "playerName": "Olivia Sorstrommen Vestre",
+   "seed": 2
+  },
+  {
+   "originLabel": "A3",
+   "playerId": 8063,
+   "playerName": "Adam Menyar Abusagfa",
+   "seed": 3
+  },
+  {
+   "originLabel": "A4",
+   "playerId": 6351,
+   "playerName": "Tollak Nesse Haland",
+   "seed": 4
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "divisionRank": 3,
+   "name": "C-mellomspill",
+   "stageId": 357
+  }
+ ],
+ "tournamentId": 83,
+ "tournamentName": "Jærliga 2026/27 #16",
+ "tournamentStages": [
+  {
+   "id": 351,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 352,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 353,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 354,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 355,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5.plass",
+   "status": "Finished"
+  },
+  {
+   "id": 356,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 357,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 358,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-sluttspill",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}

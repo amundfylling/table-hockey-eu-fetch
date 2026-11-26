@@ -599,7 +599,7 @@
   "name": "Riga Cup 2026",
   "organizerId": 13,
   "organizerName": "Latvian Table Hockey Federation",
-  "playerCount": 82,
+  "playerCount": 86,
   "startDate": "2026-12-05T00:00:00Z",
   "status": "Planned"
  },
@@ -1109,7 +1109,7 @@
   "name": "Jærliga 2026/27 #16",
   "organizerId": 3,
   "organizerName": "Jærligaen i Bordhockey",
-  "playerCount": 9,
+  "playerCount": 14,
   "seriesInfo": {
    "color": "#15803d",
    "hasCustomName": true,
@@ -1121,6 +1121,7 @@
    "weight": 1
   },
   "startDate": "2026-11-25T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Andreas Fjermestad"
  }
 ]

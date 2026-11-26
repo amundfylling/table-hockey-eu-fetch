@@ -1,0 +1,327 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-25T17:59:41.656124Z",
+ "cycles": 1,
+ "divisionRank": 3,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": false,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": true,
+    "placeFrom": 1,
+    "playerIds": [
+     3758,
+     3793,
+     6351,
+     8063
+    ],
+    "stageName": ""
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": []
+ },
+ "groupCount": 1,
+ "groups": [
+  {
+   "cutLines": [],
+   "cutLinesFromRules": true,
+   "cutSegments": [],
+   "id": 325,
+   "label": "A",
+   "matches": [
+    {
+     "awayPlayerId": 6351,
+     "awayPlayerName": "Tollak Nesse Haland",
+     "awayScore": 0,
+     "homePlayerId": 3758,
+     "homePlayerName": "Sondre Engelsvoll",
+     "homeScore": 2,
+     "id": 27479,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 8063,
+     "awayPlayerName": "Adam Menyar Abusagfa",
+     "awayScore": 2,
+     "homePlayerId": 3793,
+     "homePlayerName": "Olivia Sorstrommen Vestre",
+     "homeScore": 0,
+     "id": 27480,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 8063,
+     "awayPlayerName": "Adam Menyar Abusagfa",
+     "awayScore": 0,
+     "homePlayerId": 6351,
+     "homePlayerName": "Tollak Nesse Haland",
+     "homeScore": 1,
+     "id": 27481,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 3793,
+     "awayPlayerName": "Olivia Sorstrommen Vestre",
+     "awayScore": 0,
+     "homePlayerId": 3758,
+     "homePlayerName": "Sondre Engelsvoll",
+     "homeScore": 10,
+     "id": 27482,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 3793,
+     "awayPlayerName": "Olivia Sorstrommen Vestre",
+     "awayScore": 5,
+     "homePlayerId": 6351,
+     "homePlayerName": "Tollak Nesse Haland",
+     "homeScore": 0,
+     "id": 27483,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 1,
+     "walkover": "Home",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 3758,
+     "awayPlayerName": "Sondre Engelsvoll",
+     "awayScore": 3,
+     "homePlayerId": 8063,
+     "homePlayerName": "Adam Menyar Abusagfa",
+     "homeScore": 0,
+     "id": 27484,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    }
+   ],
+   "players": [
+    {
+     "playerId": 3758,
+     "playerIthfId": 678253,
+     "playerName": "Sondre Engelsvoll",
+     "playerRank": 2760,
+     "seedPosition": 1
+    },
+    {
+     "playerId": 3793,
+     "playerIthfId": 675928,
+     "playerName": "Olivia Sorstrommen Vestre",
+     "playerRank": 3580,
+     "seedPosition": 2
+    },
+    {
+     "playerId": 8063,
+     "playerIthfId": 678561,
+     "playerName": "Adam Menyar Abusagfa",
+     "playerRank": 4418,
+     "seedPosition": 3
+    },
+    {
+     "playerId": 6351,
+     "playerIthfId": 678066,
+     "playerName": "Tollak Nesse Haland",
+     "playerRank": 4099,
+     "seedPosition": 4
+    }
+   ],
+   "stageId": 357,
+   "standings": [
+    {
+     "draws": 0,
+     "goalDifference": 15,
+     "goalsAgainst": 0,
+     "goalsFor": 15,
+     "isManual": false,
+     "losses": 0,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 3,
+     "playerId": 3758,
+     "playerName": "Sondre Engelsvoll",
+     "points": 6,
+     "position": 1,
+     "tieUnresolved": false,
+     "wins": 3
+    },
+    {
+     "draws": 0,
+     "goalDifference": -7,
+     "goalsAgainst": 12,
+     "goalsFor": 5,
+     "isManual": false,
+     "losses": 2,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 3,
+     "playerId": 3793,
+     "playerName": "Olivia Sorstrommen Vestre",
+     "points": 2,
+     "position": 2,
+     "tieUnresolved": false,
+     "wins": 1
+    },
+    {
+     "draws": 0,
+     "goalDifference": -2,
+     "goalsAgainst": 4,
+     "goalsFor": 2,
+     "isManual": false,
+     "losses": 2,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 3,
+     "playerId": 8063,
+     "playerName": "Adam Menyar Abusagfa",
+     "points": 2,
+     "position": 3,
+     "tieUnresolved": false,
+     "wins": 1
+    },
+    {
+     "draws": 0,
+     "goalDifference": -6,
+     "goalsAgainst": 7,
+     "goalsFor": 1,
+     "isManual": false,
+     "losses": 2,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 3,
+     "playerId": 6351,
+     "playerName": "Tollak Nesse Haland",
+     "points": 2,
+     "position": 4,
+     "tieUnresolved": false,
+     "wins": 1
+    }
+   ]
+  }
+ ],
+ "hasPlayingDependents": true,
+ "id": 357,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": false,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "C-mellomspill",
+ "placementBands": [],
+ "playoffRounds": [],
+ "playoffSeeds": [],
+ "roundRobinSchedule": "FewestRounds",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": ""
+  }
+ ],
+ "tournamentId": 83,
+ "tournamentName": "Jærliga 2026/27 #16",
+ "tournamentStages": [
+  {
+   "id": 351,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 352,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 353,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 354,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 355,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5.plass",
+   "status": "Finished"
+  },
+  {
+   "id": 356,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 357,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 358,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-sluttspill",
+   "status": "Finished"
+  }
+ ],
+ "type": "RoundRobin",
+ "typeDisplayName": "Round Robin"
+}

@@ -1,0 +1,325 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-25T16:01:32.968917Z",
+ "cycles": 1,
+ "divisionRank": 1,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 1,
+    "placeTo": 4,
+    "playerIds": [],
+    "stageId": 352,
+    "stageName": "A-Mellomspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 15,
+    "stageId": 352,
+    "stageName": "A-Mellomspill",
+    "total": 15
+   }
+  ]
+ },
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 354,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "A-Sluttspill",
+ "placementBands": [
+  {
+   "endPlace": 4,
+   "size": 2,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 1,
+   "startPlace": 3,
+   "status": "Available"
+  }
+ ],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 3,
+   "gamesToWin": 2,
+   "id": 429,
+   "matches": [
+    {
+     "awayOrigin": "A4",
+     "awayPlayerId": 1589,
+     "awayPlayerName": "Sille Moberg",
+     "awayScore": 0,
+     "awaySeed": 4,
+     "clinchedAt": 1,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 1981,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 1986,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 81,
+     "homePlayerName": "Amund Risa Fylling",
+     "homeScore": 2,
+     "homeSeed": 1,
+     "id": 928,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A3",
+     "awayPlayerId": 333,
+     "awayPlayerName": "Sinus Moberg",
+     "awayScore": 1,
+     "awaySeed": 3,
+     "clinchedAt": 2,
+     "games": [
+      {
+       "awayScore": 6,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 1979,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 7,
+       "id": 1987,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 3,
+       "homeScore": 3,
+       "id": 1994,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A2",
+     "homePlayerId": 72,
+     "homePlayerName": "Andreas Fjermestad",
+     "homeScore": 2,
+     "homeSeed": 2,
+     "id": 929,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 1,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 354
+  },
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 3,
+   "gamesToWin": 2,
+   "id": 430,
+   "matches": [
+    {
+     "awayOrigin": "A2",
+     "awayPlayerId": 72,
+     "awayPlayerName": "Andreas Fjermestad",
+     "awayScore": 2,
+     "awaySeed": 2,
+     "clinchedAt": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 1995,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 1996,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 1997,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 81,
+     "homePlayerName": "Amund Risa Fylling",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 930,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 2,
+   "stageId": 354
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A1",
+   "playerId": 81,
+   "playerName": "Amund Risa Fylling",
+   "seed": 1
+  },
+  {
+   "originLabel": "A2",
+   "playerId": 72,
+   "playerName": "Andreas Fjermestad",
+   "seed": 2
+  },
+  {
+   "originLabel": "A3",
+   "playerId": 333,
+   "playerName": "Sinus Moberg",
+   "seed": 3
+  },
+  {
+   "originLabel": "A4",
+   "playerId": 1589,
+   "playerName": "Sille Moberg",
+   "seed": 4
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "divisionRank": 1,
+   "name": "A-Mellomspill",
+   "stageId": 352
+  }
+ ],
+ "tournamentId": 83,
+ "tournamentName": "Jærliga 2026/27 #16",
+ "tournamentStages": [
+  {
+   "id": 351,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 352,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 353,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 354,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 355,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5.plass",
+   "status": "Finished"
+  },
+  {
+   "id": 356,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 357,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 358,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-sluttspill",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}

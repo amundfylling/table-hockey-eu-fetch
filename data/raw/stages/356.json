@@ -1,0 +1,349 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-25T16:02:47.146414Z",
+ "cycles": 1,
+ "divisionRank": 2,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 1,
+    "placeTo": 4,
+    "playerIds": [],
+    "stageId": 353,
+    "stageName": "B-mellomspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 6,
+    "stageId": 353,
+    "stageName": "B-mellomspill",
+    "total": 6
+   }
+  ]
+ },
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 356,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "B-sluttspill",
+ "placementBands": [
+  {
+   "endPlace": 4,
+   "size": 2,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 1,
+   "startPlace": 3,
+   "status": "Generated"
+  }
+ ],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 432,
+   "matches": [
+    {
+     "awayOrigin": "A4",
+     "awayPlayerId": 5901,
+     "awayPlayerName": "Mamadou Yero Bah",
+     "awayScore": 0,
+     "awaySeed": 4,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 1977,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 4501,
+     "homePlayerName": "Alex Lauritsen",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 932,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "Away"
+    },
+    {
+     "awayOrigin": "A3",
+     "awayPlayerId": 8056,
+     "awayPlayerName": "Neo Lonne",
+     "awayScore": 0,
+     "awaySeed": 3,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 1978,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A2",
+     "homePlayerId": 2761,
+     "homePlayerName": "Emil Bjondal Lonne",
+     "homeScore": 1,
+     "homeSeed": 2,
+     "id": 933,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 1,
+     "walkover": "Away"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 356
+  },
+  {
+   "bandEndPlace": 4,
+   "bandSize": 4,
+   "bandStartPlace": 1,
+   "bestOf": 3,
+   "gamesToWin": 2,
+   "id": 433,
+   "matches": [
+    {
+     "awayOrigin": "A2",
+     "awayPlayerId": 2761,
+     "awayPlayerName": "Emil Bjondal Lonne",
+     "awayScore": 1,
+     "awaySeed": 2,
+     "clinchedAt": 2,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 1985,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 1990,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 3,
+       "homeScore": 5,
+       "id": 1991,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 4501,
+     "homePlayerName": "Alex Lauritsen",
+     "homeScore": 2,
+     "homeSeed": 1,
+     "id": 934,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 2,
+   "stageId": 356
+  },
+  {
+   "bandEndPlace": 4,
+   "bandSize": 2,
+   "bandStartPlace": 3,
+   "bestOf": 3,
+   "gamesToWin": 2,
+   "id": 436,
+   "matches": [
+    {
+     "awayOrigin": "A4",
+     "awayPlayerId": 5901,
+     "awayPlayerName": "Mamadou Yero Bah",
+     "awayScore": 2,
+     "awaySeed": 4,
+     "clinchedAt": 1,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 1984,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 1992,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A3",
+     "homePlayerId": 8056,
+     "homePlayerName": "Neo Lonne",
+     "homeScore": 0,
+     "homeSeed": 3,
+     "id": 938,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 356
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A1",
+   "playerId": 4501,
+   "playerName": "Alex Lauritsen",
+   "seed": 1
+  },
+  {
+   "originLabel": "A2",
+   "playerId": 2761,
+   "playerName": "Emil Bjondal Lonne",
+   "seed": 2
+  },
+  {
+   "originLabel": "A3",
+   "playerId": 8056,
+   "playerName": "Neo Lonne",
+   "seed": 3
+  },
+  {
+   "originLabel": "A4",
+   "playerId": 5901,
+   "playerName": "Mamadou Yero Bah",
+   "seed": 4
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "divisionRank": 2,
+   "name": "B-mellomspill",
+   "stageId": 353
+  }
+ ],
+ "tournamentId": 83,
+ "tournamentName": "Jærliga 2026/27 #16",
+ "tournamentStages": [
+  {
+   "id": 351,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 352,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 353,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 354,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 355,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5.plass",
+   "status": "Finished"
+  },
+  {
+   "id": 356,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 357,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 358,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-sluttspill",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}
