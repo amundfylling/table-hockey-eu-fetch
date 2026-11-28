@@ -599,7 +599,7 @@
   "name": "Riga Cup 2026",
   "organizerId": 13,
   "organizerName": "Latvian Table Hockey Federation",
-  "playerCount": 97,
+  "playerCount": 104,
   "startDate": "2026-12-05T00:00:00Z",
   "status": "Planned"
  },
@@ -1083,14 +1083,27 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "SLO",
-  "currentStages": [],
+  "currentStages": [
+   {
+    "name": "Playoff",
+    "playedMatches": 0,
+    "stageId": 360,
+    "totalMatches": 7
+   },
+   {
+    "name": "9th place",
+    "playedMatches": 0,
+    "stageId": 361,
+    "totalMatches": 1
+   }
+  ],
   "effectiveOrganizerName": "Slovenian Table Hockey Federation",
   "endDate": "2026-11-28T00:00:00Z",
   "id": 82,
   "level": "Level4",
   "location": "Kranj",
   "name": "Kranj Cup 2026",
-  "playerCount": 6,
+  "playerCount": 10,
   "startDate": "2026-11-28T00:00:00Z",
   "status": "Planned"
  },
@@ -1123,5 +1136,33 @@
   "startDate": "2026-11-25T00:00:00Z",
   "status": "Completed",
   "winnerName": "Andreas Fjermestad"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Bergensligaen",
+  "endDate": "2026-12-01T00:00:00Z",
+  "id": 85,
+  "level": "Level5",
+  "location": "Bergen",
+  "name": "Bergensliga Autumn 2026 #15",
+  "organizerId": 8,
+  "organizerName": "Bergensligaen",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#0f766e",
+   "hasCustomName": false,
+   "number": 15,
+   "seasonId": 3,
+   "seasonLabel": "Autumn 2026",
+   "seriesId": 4,
+   "seriesName": "Bergensliga",
+   "weight": 1
+  },
+  "startDate": "2026-12-01T00:00:00Z",
+  "status": "Planned"
  }
 ]
