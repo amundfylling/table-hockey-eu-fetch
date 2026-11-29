@@ -1,0 +1,125 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-28T11:50:42.275414Z",
+ "cycles": 1,
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 361,
+ "isAwaitingField": false,
+ "isForFun": true,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "9th place",
+ "placementBands": [],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 2,
+   "bandSize": 2,
+   "bandStartPlace": 1,
+   "bestOf": 3,
+   "gamesToWin": 2,
+   "id": 443,
+   "matches": [
+    {
+     "awayOrigin": "A10",
+     "awayPlayerId": 2546,
+     "awayPlayerName": "Davor Benic",
+     "awayScore": 0,
+     "awaySeed": 2,
+     "clinchedAt": 1,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 1998,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 2002,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A9",
+     "homePlayerId": 1694,
+     "homePlayerName": "Grega Segula",
+     "homeScore": 2,
+     "homeSeed": 1,
+     "id": 953,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 361
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A9",
+   "playerId": 1694,
+   "playerName": "Grega Segula",
+   "seed": 1
+  },
+  {
+   "originLabel": "A10",
+   "playerId": 2546,
+   "playerName": "Davor Benic",
+   "seed": 2
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": "Basic groups",
+   "stageId": 359
+  }
+ ],
+ "tournamentId": 82,
+ "tournamentName": "Kranj Cup 2026",
+ "tournamentStages": [
+  {
+   "id": 359,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Basic groups",
+   "status": "Finished"
+  },
+  {
+   "id": 360,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Playoff",
+   "status": "Ongoing"
+  },
+  {
+   "id": 361,
+   "isAwaitingField": false,
+   "isForFun": true,
+   "name": "9th place",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}

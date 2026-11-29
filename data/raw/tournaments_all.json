@@ -599,7 +599,7 @@
   "name": "Riga Cup 2026",
   "organizerId": 13,
   "organizerName": "Latvian Table Hockey Federation",
-  "playerCount": 104,
+  "playerCount": 111,
   "startDate": "2026-12-05T00:00:00Z",
   "status": "Planned"
  },
@@ -765,14 +765,21 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "EST",
-  "currentStages": [],
+  "currentStages": [
+   {
+    "name": "Group",
+    "playedMatches": 60,
+    "stageId": 362,
+    "totalMatches": 72
+   }
+  ],
   "effectiveOrganizerName": "Estonian Table Hockey Union",
   "endDate": "2026-11-29T00:00:00Z",
   "id": 60,
   "level": "Level4",
   "location": "Tallinn",
   "name": "Estonian Championships 2026 #2",
-  "playerCount": 8,
+  "playerCount": 9,
   "startDate": "2026-11-29T00:00:00Z",
   "status": "Planned"
  },
@@ -1083,20 +1090,7 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "SLO",
-  "currentStages": [
-   {
-    "name": "Playoff",
-    "playedMatches": 0,
-    "stageId": 360,
-    "totalMatches": 7
-   },
-   {
-    "name": "9th place",
-    "playedMatches": 0,
-    "stageId": 361,
-    "totalMatches": 1
-   }
-  ],
+  "currentStages": [],
   "effectiveOrganizerName": "Slovenian Table Hockey Federation",
   "endDate": "2026-11-28T00:00:00Z",
   "id": 82,
@@ -1105,7 +1099,8 @@
   "name": "Kranj Cup 2026",
   "playerCount": 10,
   "startDate": "2026-11-28T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Anze Bozic"
  },
  {
   "bannerFromSeries": false,
@@ -1163,6 +1158,34 @@
    "weight": 1
   },
   "startDate": "2026-12-01T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Jærligaen i Bordhockey",
+  "endDate": "2026-12-02T00:00:00Z",
+  "id": 86,
+  "level": "Level5",
+  "location": "Aula, Bygg C, Frøyland Skule., Kvernaland",
+  "name": "Jærliga 2026/27 2026 #18",
+  "organizerId": 3,
+  "organizerName": "Jærligaen i Bordhockey",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#15803d",
+   "hasCustomName": false,
+   "number": 18,
+   "seasonId": 1,
+   "seasonLabel": "2026",
+   "seriesId": 1,
+   "seriesName": "Jærliga 2026/27",
+   "weight": 1
+  },
+  "startDate": "2026-12-02T00:00:00Z",
   "status": "Planned"
  }
 ]
