@@ -1,0 +1,189 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-29T23:37:46.741391Z",
+ "cycles": 1,
+ "divisionRank": 2,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 1,
+    "placeTo": 2,
+    "playerIds": [],
+    "stageId": 395,
+    "stageName": "B-mellomspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 10,
+    "stageId": 395,
+    "stageName": "B-mellomspill",
+    "total": 10
+   }
+  ]
+ },
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 397,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "B-Sluttspill",
+ "placementBands": [],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 2,
+   "bandSize": 2,
+   "bandStartPlace": 1,
+   "bestOf": 3,
+   "gamesToWin": 2,
+   "id": 504,
+   "matches": [
+    {
+     "awayOrigin": "A2",
+     "awayPlayerId": 1532,
+     "awayPlayerName": "Ruben Nesse Haland",
+     "awayScore": 0,
+     "awaySeed": 2,
+     "clinchedAt": 1,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2180,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 2181,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 333,
+     "homePlayerName": "Sinus Moberg",
+     "homeScore": 2,
+     "homeSeed": 1,
+     "id": 1059,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 397
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A1",
+   "playerId": 333,
+   "playerName": "Sinus Moberg",
+   "seed": 1
+  },
+  {
+   "originLabel": "A2",
+   "playerId": 1532,
+   "playerName": "Ruben Nesse Haland",
+   "seed": 2
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "divisionRank": 2,
+   "name": "B-mellomspill",
+   "stageId": 395
+  }
+ ],
+ "tournamentId": 93,
+ "tournamentName": "Jærliga 2026/27 #7",
+ "tournamentStages": [
+  {
+   "id": 393,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 394,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 395,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 396,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 397,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 398,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-Mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 399,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5. Plass",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}

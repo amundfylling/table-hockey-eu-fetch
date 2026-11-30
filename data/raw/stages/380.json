@@ -1,0 +1,474 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-29T22:32:06.075339Z",
+ "cycles": 1,
+ "divisionRank": 2,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": true,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 4,
+    "playerIds": [],
+    "stageId": 378,
+    "stageName": "Grunnspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "groupLabel": "A",
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 10,
+    "stageId": 378,
+    "stageName": "Grunnspill",
+    "total": 10
+   },
+   {
+    "clinchedCount": 0,
+    "groupLabel": "B",
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 15,
+    "stageId": 378,
+    "stageName": "Grunnspill",
+    "total": 15
+   }
+  ]
+ },
+ "groupCount": 1,
+ "groups": [
+  {
+   "cutLines": [
+    4
+   ],
+   "cutLinesFromRules": true,
+   "cutSegments": [
+    {
+     "from": 1,
+     "targets": [
+      "B-sluttspill"
+     ],
+     "to": 4
+    },
+    {
+     "from": 5,
+     "targets": [],
+     "to": 5
+    }
+   ],
+   "id": 345,
+   "label": "A",
+   "matches": [
+    {
+     "awayPlayerId": 1532,
+     "awayPlayerName": "Ruben Nesse Haland",
+     "awayScore": 3,
+     "homePlayerId": 2066,
+     "homePlayerName": "Nicolas Trae",
+     "homeScore": 1,
+     "id": 27941,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1702,
+     "awayPlayerName": "Sondre Schulze Stapnes",
+     "awayScore": 1,
+     "homePlayerId": 627,
+     "homePlayerName": "Kjartan Moberg",
+     "homeScore": 4,
+     "id": 27942,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 6351,
+     "awayPlayerName": "Tollak Nesse Haland",
+     "awayScore": 0,
+     "homePlayerId": 627,
+     "homePlayerName": "Kjartan Moberg",
+     "homeScore": 2,
+     "id": 27943,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1702,
+     "awayPlayerName": "Sondre Schulze Stapnes",
+     "awayScore": 5,
+     "homePlayerId": 6351,
+     "homePlayerName": "Tollak Nesse Haland",
+     "homeScore": 0,
+     "id": 27944,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 2066,
+     "awayPlayerName": "Nicolas Trae",
+     "awayScore": 1,
+     "homePlayerId": 1702,
+     "homePlayerName": "Sondre Schulze Stapnes",
+     "homeScore": 3,
+     "id": 27945,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 6351,
+     "awayPlayerName": "Tollak Nesse Haland",
+     "awayScore": 0,
+     "homePlayerId": 1532,
+     "homePlayerName": "Ruben Nesse Haland",
+     "homeScore": 3,
+     "id": 27946,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "homePlayerId": 627,
+     "homePlayerName": "Kjartan Moberg",
+     "id": 27947,
+     "isBox": false,
+     "isBye": true,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1532,
+     "awayPlayerName": "Ruben Nesse Haland",
+     "awayScore": 0,
+     "homePlayerId": 1702,
+     "homePlayerName": "Sondre Schulze Stapnes",
+     "homeScore": 0,
+     "id": 27948,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 627,
+     "awayPlayerName": "Kjartan Moberg",
+     "awayScore": 5,
+     "homePlayerId": 2066,
+     "homePlayerName": "Nicolas Trae",
+     "homeScore": 0,
+     "id": 27949,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "homePlayerId": 6351,
+     "homePlayerName": "Tollak Nesse Haland",
+     "id": 27950,
+     "isBox": false,
+     "isBye": true,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 6351,
+     "awayPlayerName": "Tollak Nesse Haland",
+     "awayScore": 0,
+     "homePlayerId": 2066,
+     "homePlayerName": "Nicolas Trae",
+     "homeScore": 4,
+     "id": 27951,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1532,
+     "awayPlayerName": "Ruben Nesse Haland",
+     "awayScore": 1,
+     "homePlayerId": 627,
+     "homePlayerName": "Kjartan Moberg",
+     "homeScore": 2,
+     "id": 27952,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "homePlayerId": 1702,
+     "homePlayerName": "Sondre Schulze Stapnes",
+     "id": 27953,
+     "isBox": false,
+     "isBye": true,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    }
+   ],
+   "players": [
+    {
+     "playerId": 1532,
+     "playerIthfId": 675358,
+     "playerName": "Ruben Nesse Haland",
+     "playerRank": 1523,
+     "seedPosition": 1
+    },
+    {
+     "playerId": 627,
+     "playerIthfId": 674067,
+     "playerName": "Kjartan Moberg",
+     "playerRank": 575,
+     "seedPosition": 2
+    },
+    {
+     "playerId": 2066,
+     "playerIthfId": 676051,
+     "playerName": "Nicolas Trae",
+     "playerRank": 2084,
+     "seedPosition": 3
+    },
+    {
+     "playerId": 1702,
+     "playerIthfId": 678129,
+     "playerName": "Sondre Schulze Stapnes",
+     "playerRank": 1638,
+     "seedPosition": 4
+    },
+    {
+     "playerId": 6351,
+     "playerIthfId": 678066,
+     "playerName": "Tollak Nesse Haland",
+     "playerRank": 4099,
+     "seedPosition": 5
+    }
+   ],
+   "stageId": 380,
+   "standings": [
+    {
+     "draws": 0,
+     "goalDifference": 11,
+     "goalsAgainst": 2,
+     "goalsFor": 13,
+     "isManual": false,
+     "losses": 0,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 4,
+     "playerId": 627,
+     "playerName": "Kjartan Moberg",
+     "points": 8,
+     "position": 1,
+     "tieUnresolved": false,
+     "wins": 4
+    },
+    {
+     "draws": 1,
+     "goalDifference": 4,
+     "goalsAgainst": 5,
+     "goalsFor": 9,
+     "isManual": false,
+     "losses": 1,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 4,
+     "playerId": 1702,
+     "playerName": "Sondre Schulze Stapnes",
+     "points": 5,
+     "position": 2,
+     "tieUnresolved": false,
+     "wins": 2
+    },
+    {
+     "draws": 1,
+     "goalDifference": 4,
+     "goalsAgainst": 3,
+     "goalsFor": 7,
+     "isManual": false,
+     "losses": 1,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 4,
+     "playerId": 1532,
+     "playerName": "Ruben Nesse Haland",
+     "points": 5,
+     "position": 3,
+     "tieUnresolved": false,
+     "wins": 2
+    },
+    {
+     "draws": 0,
+     "goalDifference": -5,
+     "goalsAgainst": 11,
+     "goalsFor": 6,
+     "isManual": false,
+     "losses": 3,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 4,
+     "playerId": 2066,
+     "playerName": "Nicolas Trae",
+     "points": 2,
+     "position": 4,
+     "tieUnresolved": false,
+     "wins": 1
+    },
+    {
+     "draws": 0,
+     "goalDifference": -14,
+     "goalsAgainst": 14,
+     "goalsFor": 0,
+     "isManual": false,
+     "losses": 4,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 4,
+     "playerId": 6351,
+     "playerName": "Tollak Nesse Haland",
+     "points": 0,
+     "position": 5,
+     "tieUnresolved": false,
+     "wins": 0
+    }
+   ]
+  }
+ ],
+ "hasPlayingDependents": true,
+ "id": 380,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": false,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "B-mellomspill",
+ "placementBands": [],
+ "playoffRounds": [],
+ "playoffSeeds": [],
+ "roundRobinSchedule": "FewestRounds",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": "Grunnspill",
+   "stageId": 378
+  }
+ ],
+ "tournamentId": 89,
+ "tournamentName": "Jærliga 2026/27 #3",
+ "tournamentStages": [
+  {
+   "id": 378,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 379,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 380,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 381,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 382,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 383,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5. Plass",
+   "status": "Finished"
+  }
+ ],
+ "type": "RoundRobin",
+ "typeDisplayName": "Round Robin"
+}

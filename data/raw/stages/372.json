@@ -1,0 +1,188 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-29T21:52:03.166534Z",
+ "cycles": 1,
+ "divisionRank": 1,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 5,
+    "playerIds": [],
+    "stageId": 369,
+    "stageName": "A-mellomspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 15,
+    "stageId": 369,
+    "stageName": "A-mellomspill",
+    "total": 15
+   }
+  ]
+ },
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 372,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "Kamp om 5. Plass",
+ "placementBands": [],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 2,
+   "bandSize": 2,
+   "bandStartPlace": 1,
+   "bestOf": 3,
+   "gamesToWin": 2,
+   "id": 472,
+   "matches": [
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 81,
+     "awayPlayerName": "Amund Risa Fylling",
+     "awayScore": 2,
+     "awaySeed": 2,
+     "clinchedAt": 1,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2096,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 2097,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A5",
+     "homePlayerId": 627,
+     "homePlayerName": "Kjartan Moberg",
+     "homeScore": 0,
+     "homeSeed": 1,
+     "id": 1017,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 372
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A5",
+   "playerId": 627,
+   "playerName": "Kjartan Moberg",
+   "seed": 1
+  },
+  {
+   "originLabel": "A6",
+   "playerId": 81,
+   "playerName": "Amund Risa Fylling",
+   "seed": 2
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "divisionRank": 1,
+   "name": "A-mellomspill",
+   "stageId": 369
+  }
+ ],
+ "tournamentId": 87,
+ "tournamentName": "Jærliga 2026/27 #1",
+ "tournamentStages": [
+  {
+   "id": 368,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 369,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 370,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 371,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 372,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5. Plass",
+   "status": "Finished"
+  },
+  {
+   "id": 373,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 374,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-Mellomspill",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}

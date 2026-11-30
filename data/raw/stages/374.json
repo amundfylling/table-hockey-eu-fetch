@@ -1,0 +1,291 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-29T21:52:46.801583Z",
+ "cycles": 1,
+ "divisionRank": 2,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 3,
+    "playerIds": [],
+    "stageId": 370,
+    "stageName": "B-mellomspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 10,
+    "stageId": 370,
+    "stageName": "B-mellomspill",
+    "total": 10
+   }
+  ]
+ },
+ "groupCount": 1,
+ "groups": [
+  {
+   "cutLines": [],
+   "cutLinesFromRules": false,
+   "cutSegments": [],
+   "id": 334,
+   "label": "A",
+   "matches": [
+    {
+     "awayPlayerId": 3455,
+     "awayPlayerName": "Kasper Hole Kverneland",
+     "awayScore": 0,
+     "homePlayerId": 1589,
+     "homePlayerName": "Sille Moberg",
+     "homeScore": 6,
+     "id": 27755,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "homePlayerId": 4042,
+     "homePlayerName": "Kristian Hoiland",
+     "id": 27756,
+     "isBox": false,
+     "isBye": true,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 4042,
+     "awayPlayerName": "Kristian Hoiland",
+     "awayScore": 1,
+     "homePlayerId": 3455,
+     "homePlayerName": "Kasper Hole Kverneland",
+     "homeScore": 0,
+     "id": 27757,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "homePlayerId": 1589,
+     "homePlayerName": "Sille Moberg",
+     "id": 27758,
+     "isBox": false,
+     "isBye": true,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1589,
+     "awayPlayerName": "Sille Moberg",
+     "awayScore": 5,
+     "homePlayerId": 4042,
+     "homePlayerName": "Kristian Hoiland",
+     "homeScore": 1,
+     "id": 27759,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "homePlayerId": 3455,
+     "homePlayerName": "Kasper Hole Kverneland",
+     "id": 27760,
+     "isBox": false,
+     "isBye": true,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    }
+   ],
+   "players": [
+    {
+     "playerId": 1589,
+     "playerIthfId": 676147,
+     "playerName": "Sille Moberg",
+     "playerRank": 1576,
+     "seedPosition": 1
+    },
+    {
+     "playerId": 4042,
+     "playerIthfId": 678319,
+     "playerName": "Kristian Hoiland",
+     "playerRank": 4017,
+     "seedPosition": 2
+    },
+    {
+     "playerId": 3455,
+     "playerIthfId": 678252,
+     "playerName": "Kasper Hole Kverneland",
+     "playerRank": 3457,
+     "seedPosition": 3
+    }
+   ],
+   "stageId": 374,
+   "standings": [
+    {
+     "draws": 0,
+     "goalDifference": 10,
+     "goalsAgainst": 1,
+     "goalsFor": 11,
+     "isManual": false,
+     "losses": 0,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 2,
+     "playerId": 1589,
+     "playerName": "Sille Moberg",
+     "points": 4,
+     "position": 1,
+     "tieUnresolved": false,
+     "wins": 2
+    },
+    {
+     "draws": 0,
+     "goalDifference": -3,
+     "goalsAgainst": 5,
+     "goalsFor": 2,
+     "isManual": false,
+     "losses": 1,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 2,
+     "playerId": 4042,
+     "playerName": "Kristian Hoiland",
+     "points": 2,
+     "position": 2,
+     "tieUnresolved": false,
+     "wins": 1
+    },
+    {
+     "draws": 0,
+     "goalDifference": -7,
+     "goalsAgainst": 7,
+     "goalsFor": 0,
+     "isManual": false,
+     "losses": 2,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 2,
+     "playerId": 3455,
+     "playerName": "Kasper Hole Kverneland",
+     "points": 0,
+     "position": 3,
+     "tieUnresolved": false,
+     "wins": 0
+    }
+   ]
+  }
+ ],
+ "hasPlayingDependents": false,
+ "id": 374,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": false,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "C-Mellomspill",
+ "placementBands": [],
+ "playoffRounds": [],
+ "playoffSeeds": [],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "divisionRank": 2,
+   "name": "B-mellomspill",
+   "stageId": 370
+  }
+ ],
+ "tournamentId": 87,
+ "tournamentName": "Jærliga 2026/27 #1",
+ "tournamentStages": [
+  {
+   "id": 368,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 369,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 370,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 371,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 372,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5. Plass",
+   "status": "Finished"
+  },
+  {
+   "id": 373,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 374,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "C-Mellomspill",
+   "status": "Finished"
+  }
+ ],
+ "type": "RoundRobin",
+ "typeDisplayName": "Round Robin"
+}

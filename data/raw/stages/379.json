@@ -1,0 +1,551 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-29T22:31:39.880028Z",
+ "cycles": 1,
+ "divisionRank": 1,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": true,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [
+     "A",
+     "B"
+    ],
+    "isRoster": false,
+    "placeFrom": 1,
+    "placeTo": 3,
+    "playerIds": [],
+    "stageId": 378,
+    "stageName": "Grunnspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "groupLabel": "A",
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 10,
+    "stageId": 378,
+    "stageName": "Grunnspill",
+    "total": 10
+   },
+   {
+    "clinchedCount": 0,
+    "groupLabel": "B",
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 15,
+    "stageId": 378,
+    "stageName": "Grunnspill",
+    "total": 15
+   }
+  ]
+ },
+ "groupCount": 1,
+ "groups": [
+  {
+   "cutLines": [
+    4
+   ],
+   "cutLinesFromRules": true,
+   "cutSegments": [
+    {
+     "from": 1,
+     "targets": [
+      "A-Sluttspill"
+     ],
+     "to": 4
+    },
+    {
+     "from": 5,
+     "targets": [
+      "Kamp om 5. Plass"
+     ],
+     "to": 6
+    }
+   ],
+   "id": 343,
+   "label": "A",
+   "matches": [
+    {
+     "awayPlayerId": 29,
+     "awayPlayerName": "Magnus Klippen",
+     "awayScore": 5,
+     "homePlayerId": 224,
+     "homePlayerName": "Benjamin Nygard",
+     "homeScore": 1,
+     "id": 27923,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 240,
+     "awayPlayerName": "Arne Hetlelid",
+     "awayScore": 2,
+     "homePlayerId": 29,
+     "homePlayerName": "Magnus Klippen",
+     "homeScore": 5,
+     "id": 27924,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 72,
+     "awayPlayerName": "Andreas Fjermestad",
+     "awayScore": 3,
+     "homePlayerId": 81,
+     "homePlayerName": "Amund Risa Fylling",
+     "homeScore": 4,
+     "id": 27925,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 81,
+     "awayPlayerName": "Amund Risa Fylling",
+     "awayScore": 4,
+     "homePlayerId": 333,
+     "homePlayerName": "Sinus Moberg",
+     "homeScore": 4,
+     "id": 27926,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 224,
+     "awayPlayerName": "Benjamin Nygard",
+     "awayScore": 1,
+     "homePlayerId": 240,
+     "homePlayerName": "Arne Hetlelid",
+     "homeScore": 1,
+     "id": 27927,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 72,
+     "awayPlayerName": "Andreas Fjermestad",
+     "awayScore": 4,
+     "homePlayerId": 333,
+     "homePlayerName": "Sinus Moberg",
+     "homeScore": 1,
+     "id": 27928,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 333,
+     "awayPlayerName": "Sinus Moberg",
+     "awayScore": 2,
+     "homePlayerId": 29,
+     "homePlayerName": "Magnus Klippen",
+     "homeScore": 6,
+     "id": 27929,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 240,
+     "awayPlayerName": "Arne Hetlelid",
+     "awayScore": 3,
+     "homePlayerId": 81,
+     "homePlayerName": "Amund Risa Fylling",
+     "homeScore": 3,
+     "id": 27930,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 72,
+     "awayPlayerName": "Andreas Fjermestad",
+     "awayScore": 0,
+     "homePlayerId": 224,
+     "homePlayerName": "Benjamin Nygard",
+     "homeScore": 3,
+     "id": 27931,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 81,
+     "awayPlayerName": "Amund Risa Fylling",
+     "awayScore": 2,
+     "homePlayerId": 224,
+     "homePlayerName": "Benjamin Nygard",
+     "homeScore": 3,
+     "id": 27932,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 72,
+     "awayPlayerName": "Andreas Fjermestad",
+     "awayScore": 1,
+     "homePlayerId": 29,
+     "homePlayerName": "Magnus Klippen",
+     "homeScore": 5,
+     "id": 27933,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 240,
+     "awayPlayerName": "Arne Hetlelid",
+     "awayScore": 2,
+     "homePlayerId": 333,
+     "homePlayerName": "Sinus Moberg",
+     "homeScore": 1,
+     "id": 27934,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 240,
+     "awayPlayerName": "Arne Hetlelid",
+     "awayScore": 2,
+     "homePlayerId": 72,
+     "homePlayerName": "Andreas Fjermestad",
+     "homeScore": 3,
+     "id": 27935,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 224,
+     "awayPlayerName": "Benjamin Nygard",
+     "awayScore": 5,
+     "homePlayerId": 333,
+     "homePlayerName": "Sinus Moberg",
+     "homeScore": 0,
+     "id": 27936,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 29,
+     "awayPlayerName": "Magnus Klippen",
+     "awayScore": 2,
+     "homePlayerId": 81,
+     "homePlayerName": "Amund Risa Fylling",
+     "homeScore": 2,
+     "id": 27937,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    }
+   ],
+   "players": [
+    {
+     "playerId": 29,
+     "playerIthfId": 660648,
+     "playerName": "Magnus Klippen",
+     "playerRank": 30,
+     "seedPosition": 1
+    },
+    {
+     "playerId": 81,
+     "playerIthfId": 660869,
+     "playerName": "Amund Risa Fylling",
+     "playerRank": 83,
+     "seedPosition": 2
+    },
+    {
+     "playerId": 224,
+     "playerIthfId": 670684,
+     "playerName": "Benjamin Nygard",
+     "playerRank": 227,
+     "seedPosition": 3
+    },
+    {
+     "playerId": 72,
+     "playerIthfId": 660870,
+     "playerName": "Andreas Fjermestad",
+     "playerRank": 74,
+     "seedPosition": 4
+    },
+    {
+     "playerId": 240,
+     "playerIthfId": 220131,
+     "playerName": "Arne Hetlelid",
+     "playerRank": 254,
+     "seedPosition": 5
+    },
+    {
+     "playerId": 333,
+     "playerIthfId": 673937,
+     "playerName": "Sinus Moberg",
+     "playerRank": 337,
+     "seedPosition": 6
+    }
+   ],
+   "stageId": 379,
+   "standings": [
+    {
+     "draws": 1,
+     "goalDifference": 15,
+     "goalsAgainst": 8,
+     "goalsFor": 23,
+     "isManual": false,
+     "losses": 0,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 5,
+     "playerId": 29,
+     "playerName": "Magnus Klippen",
+     "points": 9,
+     "position": 1,
+     "tieUnresolved": false,
+     "wins": 4
+    },
+    {
+     "draws": 1,
+     "goalDifference": 5,
+     "goalsAgainst": 8,
+     "goalsFor": 13,
+     "isManual": false,
+     "losses": 1,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 5,
+     "playerId": 224,
+     "playerName": "Benjamin Nygard",
+     "points": 7,
+     "position": 2,
+     "tieUnresolved": false,
+     "wins": 3
+    },
+    {
+     "draws": 3,
+     "goalDifference": 0,
+     "goalsAgainst": 15,
+     "goalsFor": 15,
+     "isManual": false,
+     "losses": 1,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 5,
+     "playerId": 81,
+     "playerName": "Amund Risa Fylling",
+     "points": 5,
+     "position": 3,
+     "tieUnresolved": false,
+     "wins": 1
+    },
+    {
+     "draws": 0,
+     "goalDifference": -4,
+     "goalsAgainst": 15,
+     "goalsFor": 11,
+     "isManual": false,
+     "losses": 3,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 5,
+     "playerId": 72,
+     "playerName": "Andreas Fjermestad",
+     "points": 4,
+     "position": 4,
+     "tieUnresolved": false,
+     "wins": 2
+    },
+    {
+     "draws": 2,
+     "goalDifference": -3,
+     "goalsAgainst": 13,
+     "goalsFor": 10,
+     "isManual": false,
+     "losses": 2,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 5,
+     "playerId": 240,
+     "playerName": "Arne Hetlelid",
+     "points": 4,
+     "position": 5,
+     "tieUnresolved": false,
+     "wins": 1
+    },
+    {
+     "draws": 1,
+     "goalDifference": -13,
+     "goalsAgainst": 21,
+     "goalsFor": 8,
+     "isManual": false,
+     "losses": 4,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 5,
+     "playerId": 333,
+     "playerName": "Sinus Moberg",
+     "points": 1,
+     "position": 6,
+     "tieUnresolved": false,
+     "wins": 0
+    }
+   ]
+  }
+ ],
+ "hasPlayingDependents": true,
+ "id": 379,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": false,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "A-Mellomspill",
+ "placementBands": [],
+ "playoffRounds": [],
+ "playoffSeeds": [],
+ "roundRobinSchedule": "FewestRounds",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": "Grunnspill",
+   "stageId": 378
+  }
+ ],
+ "tournamentId": 89,
+ "tournamentName": "Jærliga 2026/27 #3",
+ "tournamentStages": [
+  {
+   "id": 378,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 379,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 380,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-mellomspill",
+   "status": "Finished"
+  },
+  {
+   "id": 381,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "B-sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 382,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "A-Sluttspill",
+   "status": "Finished"
+  },
+  {
+   "id": 383,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 5. Plass",
+   "status": "Finished"
+  }
+ ],
+ "type": "RoundRobin",
+ "typeDisplayName": "Round Robin"
+}

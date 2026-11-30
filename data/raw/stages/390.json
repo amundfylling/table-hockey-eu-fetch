@@ -1,0 +1,144 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-11-29T23:19:47.650062Z",
+ "cycles": 1,
+ "divisionRank": 2,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 3,
+    "placeTo": 4,
+    "playerIds": [],
+    "stageId": 388,
+    "stageName": "Munnspill"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 10,
+    "stageId": 388,
+    "stageName": "Munnspill",
+    "total": 10
+   }
+  ]
+ },
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 390,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "Omkamp om 3 plassen",
+ "placementBands": [],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 2,
+   "bandSize": 2,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 497,
+   "matches": [
+    {
+     "awayOrigin": "A4",
+     "awayPlayerId": 72,
+     "awayPlayerName": "Andreas Fjermestad",
+     "awayScore": 1,
+     "awaySeed": 2,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 0,
+       "id": 2162,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A3",
+     "homePlayerId": 224,
+     "homePlayerName": "Benjamin Nygard",
+     "homeScore": 0,
+     "homeSeed": 1,
+     "id": 1050,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 390
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A3",
+   "playerId": 224,
+   "playerName": "Benjamin Nygard",
+   "seed": 1
+  },
+  {
+   "originLabel": "A4",
+   "playerId": 72,
+   "playerName": "Andreas Fjermestad",
+   "seed": 2
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": "Munnspill",
+   "stageId": 388
+  }
+ ],
+ "tournamentId": 91,
+ "tournamentName": "Jærliga 2026/27 #5",
+ "tournamentStages": [
+  {
+   "id": 388,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Munnspill",
+   "status": "Finished"
+  },
+  {
+   "id": 389,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Finale",
+   "status": "Finished"
+  },
+  {
+   "id": 390,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Omkamp om 3 plassen",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}
