@@ -63,6 +63,7 @@ ithf_id,name,nation,result,player_id,matched_name,candidates
 678251,Alise Saulite,LAT,no_match,,,
 678252,Kasper Hole Kverneland,NOR,matched,16302,Kasper Hole Kverneland,
 678254,Emil Bjondal Lonne,NOR,matched,16291,Emil Bjøndal Lønne,
+678289,Petter Engelsvoll,NOR,matched,16341,Petter Engelsvoll,
 678290,Miks Avotins,LAT,no_match,,,
 678293,Katrine Elizabete Vjatere,LAT,no_match,,,
 678318,Alex Lauritsen,NOR,matched,16400,Alex Lauritsen,
@@ -79,3 +80,4 @@ ithf_id,name,nation,result,player_id,matched_name,candidates
 678535,Darta Peipa,LAT,no_match,,,
 678545,Kristine Eide,NOR,no_match,,,
 678561,Adam Menyar Abusagfa,NOR,no_match,,,
+678562,Neo Lonne,NOR,no_match,,,
