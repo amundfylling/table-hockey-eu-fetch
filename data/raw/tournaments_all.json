@@ -618,7 +618,14 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "LAT",
-  "currentStages": [],
+  "currentStages": [
+   {
+    "name": "Groups",
+    "playedMatches": 904,
+    "stageId": 437,
+    "totalMatches": 1224
+   }
+  ],
   "effectiveOrganizerName": "Latvian Table Hockey Federation",
   "endDate": "2026-12-06T00:00:00Z",
   "id": 48,
@@ -627,7 +634,7 @@
   "name": "Riga Cup 2026",
   "organizerId": 13,
   "organizerName": "Latvian Table Hockey Federation",
-  "playerCount": 165,
+  "playerCount": 162,
   "startDate": "2026-12-05T00:00:00Z",
   "status": "Planned"
  },
@@ -1579,5 +1586,33 @@
   "startDate": "2026-12-03T00:00:00Z",
   "status": "Completed",
   "winnerName": "Krisjanis Zemnickis"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Bergensligaen",
+  "endDate": "2026-12-08T00:00:00Z",
+  "id": 102,
+  "level": "Level5",
+  "location": "Bergen",
+  "name": "Bergensliga Autumn 2026 #16",
+  "organizerId": 8,
+  "organizerName": "Bergensligaen",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#0f766e",
+   "hasCustomName": false,
+   "number": 16,
+   "seasonId": 3,
+   "seasonLabel": "Autumn 2026",
+   "seriesId": 4,
+   "seriesName": "Bergensliga",
+   "weight": 1
+  },
+  "startDate": "2026-12-08T00:00:00Z",
+  "status": "Planned"
  }
 ]
