@@ -620,10 +620,10 @@
   "country": "LAT",
   "currentStages": [
    {
-    "name": "Groups",
-    "playedMatches": 904,
-    "stageId": 437,
-    "totalMatches": 1224
+    "name": "PLAY-OFF",
+    "playedMatches": 0,
+    "stageId": 453,
+    "totalMatches": 31
    }
   ],
   "effectiveOrganizerName": "Latvian Table Hockey Federation",
@@ -1613,6 +1613,35 @@
    "weight": 1
   },
   "startDate": "2026-12-08T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": true,
+  "bannerUrl": "/api/series/1/banner?v=9ac6bd0f55f247329cddef135aec7e09",
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Jærligaen i Bordhockey",
+  "endDate": "2026-12-09T00:00:00Z",
+  "id": 103,
+  "level": "Level5",
+  "location": "Aula, Bygg C, Frøyland Skule., Kvernaland",
+  "name": "Jærliga 2026/27 # 18",
+  "organizerId": 3,
+  "organizerName": "Jærligaen i Bordhockey",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#15803d",
+   "hasCustomName": false,
+   "number": 18,
+   "seasonId": 1,
+   "seasonLabel": "2026/27",
+   "seriesId": 1,
+   "seriesName": "Jærliga",
+   "weight": 1
+  },
+  "startDate": "2026-12-09T00:00:00Z",
   "status": "Planned"
  }
 ]
