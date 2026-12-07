@@ -1,0 +1,2964 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-12-06T11:13:26.112Z",
+ "cycles": 1,
+ "divisionRank": 1,
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 453,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "PLAY-OFF",
+ "placementBands": [
+  {
+   "endPlace": 4,
+   "size": 2,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 4,
+   "startPlace": 3,
+   "status": "Generated"
+  },
+  {
+   "endPlace": 8,
+   "size": 4,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 3,
+   "startPlace": 5,
+   "status": "Available"
+  },
+  {
+   "endPlace": 16,
+   "size": 8,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 2,
+   "startPlace": 9,
+   "status": "Available"
+  },
+  {
+   "endPlace": 32,
+   "size": 16,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 1,
+   "startPlace": 17,
+   "status": "Available"
+  }
+ ],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 32,
+   "bandSize": 32,
+   "bandStartPlace": 1,
+   "bestOf": 7,
+   "gamesToWin": 4,
+   "id": 543,
+   "matches": [
+    {
+     "awayOrigin": "B16",
+     "awayPlayerId": 94,
+     "awayPlayerName": "Sergejs Mihejevs",
+     "awayScore": 0,
+     "awaySeed": 32,
+     "clinchedAt": 3,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2444,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2445,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 3,
+       "homeScore": 4,
+       "id": 2467,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 4,
+       "homeScore": 5,
+       "id": 2481,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 5,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 27,
+     "homePlayerName": "Hugo Lonnqvist",
+     "homeScore": 4,
+     "homeSeed": 1,
+     "id": 1152,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A9",
+     "awayPlayerId": 33,
+     "awayPlayerName": "Kristaps Naglis",
+     "awayScore": 4,
+     "awaySeed": 17,
+     "clinchedAt": 6,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2462,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 2463,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 2472,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 4,
+       "homeScore": 3,
+       "id": 2494,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2495,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 6,
+       "homeScore": 3,
+       "id": 2510,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 7,
+       "homeScore": 1,
+       "id": 2518,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B8",
+     "homePlayerId": 25,
+     "homePlayerName": "Andris Liepins",
+     "homeScore": 3,
+     "homeSeed": 16,
+     "id": 1153,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 1,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A13",
+     "awayPlayerId": 24,
+     "awayPlayerName": "Martin Madera",
+     "awayScore": 1,
+     "awaySeed": 25,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2439,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2440,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 3,
+       "id": 2469,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 4,
+       "homeScore": 6,
+       "id": 2498,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 5,
+       "homeScore": 4,
+       "id": 2511,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B4",
+     "homePlayerId": 13,
+     "homePlayerName": "Edgars Naglis",
+     "homeScore": 4,
+     "homeSeed": 8,
+     "id": 1154,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 2,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B12",
+     "awayPlayerId": 26,
+     "awayPlayerName": "Gints Lasmanis",
+     "awayScore": 4,
+     "awaySeed": 24,
+     "clinchedAt": 5,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2446,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2447,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 2468,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 4,
+       "homeScore": 2,
+       "id": 2482,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 5,
+       "id": 2483,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 6,
+       "homeScore": 3,
+       "id": 2514,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A5",
+     "homePlayerId": 32,
+     "homePlayerName": "Henrijs Prokuratovs",
+     "homeScore": 2,
+     "homeSeed": 9,
+     "id": 1155,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 3,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A15",
+     "awayPlayerId": 123,
+     "awayPlayerName": "Petr Fuchs",
+     "awayScore": 0,
+     "awaySeed": 29,
+     "clinchedAt": 3,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 2460,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 2461,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 3,
+       "homeScore": 7,
+       "id": 2464,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 4,
+       "homeScore": 5,
+       "id": 2497,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 5,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B2",
+     "homePlayerId": 17,
+     "homePlayerName": "Regnars Vazolins",
+     "homeScore": 4,
+     "homeSeed": 4,
+     "id": 1156,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 4,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B10",
+     "awayPlayerId": 18,
+     "awayPlayerName": "Valts Smagars",
+     "awayScore": 4,
+     "awaySeed": 20,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2451,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 2452,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 2466,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 4,
+       "homeScore": 1,
+       "id": 2501,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 5,
+       "homeScore": 2,
+       "id": 2502,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A7",
+     "homePlayerId": 23,
+     "homePlayerName": "Krista Annija Lagzdina",
+     "homeScore": 1,
+     "homeSeed": 13,
+     "id": 1157,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 5,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B14",
+     "awayPlayerId": 49,
+     "awayPlayerName": "Rudolfs Kamzols",
+     "awayScore": 0,
+     "awaySeed": 28,
+     "clinchedAt": 3,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 9,
+       "id": 2441,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 9,
+       "id": 2442,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 4,
+       "id": 2470,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 4,
+       "homeScore": 4,
+       "id": 2499,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 5,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A3",
+     "homePlayerId": 1,
+     "homePlayerName": "Rainers Kalnins",
+     "homeScore": 4,
+     "homeSeed": 5,
+     "id": 1158,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 6,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A11",
+     "awayPlayerId": 69,
+     "awayPlayerName": "Krisjanis Zemnickis",
+     "awayScore": 1,
+     "awaySeed": 21,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2477,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 2478,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 3,
+       "id": 2479,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 4,
+       "homeScore": 2,
+       "id": 2487,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2488,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B6",
+     "homePlayerId": 22,
+     "homePlayerName": "Lukass Jurka",
+     "homeScore": 4,
+     "homeSeed": 12,
+     "id": 1159,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 4,
+     "position": 7,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A16",
+     "awayPlayerId": 122,
+     "awayPlayerName": "Martin Zenisek",
+     "awayScore": 0,
+     "awaySeed": 31,
+     "clinchedAt": 3,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 2453,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 2454,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 5,
+       "id": 2476,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 4,
+       "homeScore": 5,
+       "id": 2506,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 5,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B1",
+     "homePlayerId": 3,
+     "homePlayerName": "Edgars Caics",
+     "homeScore": 4,
+     "homeSeed": 2,
+     "id": 1160,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 8,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B9",
+     "awayPlayerId": 30,
+     "awayPlayerName": "Rolands Riekstins",
+     "awayScore": 1,
+     "awaySeed": 18,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2458,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 2459,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 3,
+       "homeScore": 3,
+       "id": 2496,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 4,
+       "homeScore": 3,
+       "id": 2509,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 6,
+       "id": 2520,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A8",
+     "homePlayerId": 19,
+     "homePlayerName": "Uno Osterman",
+     "homeScore": 4,
+     "homeSeed": 15,
+     "id": 1161,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 9,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B13",
+     "awayPlayerId": 36,
+     "awayPlayerName": "Emils Liepins",
+     "awayScore": 4,
+     "awaySeed": 26,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2480,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2489,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 3,
+       "homeScore": 0,
+       "id": 2490,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 4,
+       "homeScore": 4,
+       "id": 2491,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2505,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A4",
+     "homePlayerId": 15,
+     "homePlayerName": "Jekabs Rekis",
+     "homeScore": 1,
+     "homeSeed": 7,
+     "id": 1162,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 10,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A12",
+     "awayPlayerId": 85,
+     "awayPlayerName": "Oleksandr Pylypenko",
+     "awayScore": 4,
+     "awaySeed": 23,
+     "clinchedAt": 3,
+     "games": [
+      {
+       "awayScore": 6,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2455,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 2473,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 2474,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 4,
+       "homeScore": 1,
+       "id": 2508,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 5,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B5",
+     "homePlayerId": 10,
+     "homePlayerName": "Elvijs Silins",
+     "homeScore": 0,
+     "homeSeed": 10,
+     "id": 1163,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 11,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B15",
+     "awayPlayerId": 117,
+     "awayPlayerName": "Jan Dryak",
+     "awayScore": 1,
+     "awaySeed": 30,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2448,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 2484,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 2485,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 4,
+       "homeScore": 3,
+       "id": 2486,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 6,
+       "id": 2515,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A2",
+     "homePlayerId": 5,
+     "homePlayerName": "Eddie Nilsson",
+     "homeScore": 4,
+     "homeSeed": 3,
+     "id": 1164,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 12,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A10",
+     "awayPlayerId": 697,
+     "awayPlayerName": "Yevhen Levdansky",
+     "awayScore": 4,
+     "awaySeed": 19,
+     "clinchedAt": 6,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 2443,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2471,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 2500,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 4,
+       "homeScore": 0,
+       "id": 2512,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2513,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 6,
+       "homeScore": 3,
+       "id": 2517,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 7,
+       "homeScore": 2,
+       "id": 2521,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B7",
+     "homePlayerId": 35,
+     "homePlayerName": "Jiri Chylik ml.",
+     "homeScore": 3,
+     "homeSeed": 14,
+     "id": 1165,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 13,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A14",
+     "awayPlayerId": 64,
+     "awayPlayerName": "Michal Tous",
+     "awayScore": 4,
+     "awaySeed": 27,
+     "clinchedAt": 6,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 2456,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 7,
+       "id": 2457,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 2475,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 4,
+       "homeScore": 3,
+       "id": 2492,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 5,
+       "homeScore": 1,
+       "id": 2493,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 6,
+       "homeScore": 4,
+       "id": 2507,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 7,
+       "homeScore": 1,
+       "id": 2519,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B3",
+     "homePlayerId": 2,
+     "homePlayerName": "Evgeniy Matantsev",
+     "homeScore": 3,
+     "homeSeed": 6,
+     "id": 1166,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 14,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B11",
+     "awayPlayerId": 63,
+     "awayPlayerName": "Railends Kuhalskis",
+     "awayScore": 2,
+     "awaySeed": 22,
+     "clinchedAt": 5,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2449,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 2450,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 3,
+       "homeScore": 6,
+       "id": 2465,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 4,
+       "homeScore": 2,
+       "id": 2503,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 7,
+       "id": 2504,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 6,
+       "homeScore": 4,
+       "id": 2516,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A6",
+     "homePlayerId": 7,
+     "homePlayerName": "Artem Matantsev",
+     "homeScore": 4,
+     "homeSeed": 11,
+     "id": 1167,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 15,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 453
+  },
+  {
+   "bandEndPlace": 32,
+   "bandSize": 32,
+   "bandStartPlace": 1,
+   "bestOf": 7,
+   "gamesToWin": 4,
+   "id": 544,
+   "matches": [
+    {
+     "awayOrigin": "A9",
+     "awayPlayerId": 33,
+     "awayPlayerName": "Kristaps Naglis",
+     "awayScore": 3,
+     "awaySeed": 17,
+     "clinchedAt": 6,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2545,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 2546,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 2547,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 4,
+       "homeScore": 4,
+       "id": 2551,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2556,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 6,
+       "homeScore": 3,
+       "id": 2565,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 7,
+       "homeScore": 2,
+       "id": 2568,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 27,
+     "homePlayerName": "Hugo Lonnqvist",
+     "homeScore": 4,
+     "homeSeed": 1,
+     "id": 1168,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B12",
+     "awayPlayerId": 26,
+     "awayPlayerName": "Gints Lasmanis",
+     "awayScore": 1,
+     "awaySeed": 24,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 2528,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 2529,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 3,
+       "homeScore": 5,
+       "id": 2543,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 4,
+       "homeScore": 4,
+       "id": 2544,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 5,
+       "homeScore": 7,
+       "id": 2557,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B4",
+     "homePlayerId": 13,
+     "homePlayerName": "Edgars Naglis",
+     "homeScore": 4,
+     "homeSeed": 8,
+     "id": 1169,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 1,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B10",
+     "awayPlayerId": 18,
+     "awayPlayerName": "Valts Smagars",
+     "awayScore": 2,
+     "awaySeed": 20,
+     "clinchedAt": 5,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2522,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 2523,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 3,
+       "homeScore": 0,
+       "id": 2539,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 4,
+       "homeScore": 5,
+       "id": 2540,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 5,
+       "homeScore": 2,
+       "id": 2553,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 6,
+       "homeScore": 3,
+       "id": 2554,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B2",
+     "homePlayerId": 17,
+     "homePlayerName": "Regnars Vazolins",
+     "homeScore": 4,
+     "homeSeed": 4,
+     "id": 1170,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 2,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B6",
+     "awayPlayerId": 22,
+     "awayPlayerName": "Lukass Jurka",
+     "awayScore": 1,
+     "awaySeed": 12,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2530,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2531,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 3,
+       "homeScore": 4,
+       "id": 2541,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 4,
+       "homeScore": 1,
+       "id": 2542,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2558,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A3",
+     "homePlayerId": 1,
+     "homePlayerName": "Rainers Kalnins",
+     "homeScore": 4,
+     "homeSeed": 5,
+     "id": 1171,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 3,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A8",
+     "awayPlayerId": 19,
+     "awayPlayerName": "Uno Osterman",
+     "awayScore": 1,
+     "awaySeed": 15,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 2536,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2537,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 5,
+       "id": 2538,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 4,
+       "homeScore": 5,
+       "id": 2559,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 5,
+       "homeScore": 6,
+       "id": 2560,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B1",
+     "homePlayerId": 3,
+     "homePlayerName": "Edgars Caics",
+     "homeScore": 4,
+     "homeSeed": 2,
+     "id": 1172,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 4,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A12",
+     "awayPlayerId": 85,
+     "awayPlayerName": "Oleksandr Pylypenko",
+     "awayScore": 4,
+     "awaySeed": 23,
+     "clinchedAt": 6,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 2525,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 2534,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 2535,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 4,
+       "homeScore": 6,
+       "id": 2561,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2562,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 6,
+       "homeScore": 5,
+       "id": 2563,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 7,
+       "homeScore": 1,
+       "id": 2567,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B13",
+     "homePlayerId": 36,
+     "homePlayerName": "Emils Liepins",
+     "homeScore": 3,
+     "homeSeed": 26,
+     "id": 1173,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 5,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A10",
+     "awayPlayerId": 697,
+     "awayPlayerName": "Yevhen Levdansky",
+     "awayScore": 3,
+     "awaySeed": 19,
+     "clinchedAt": 6,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2524,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 2532,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 3,
+       "id": 2533,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 4,
+       "homeScore": 2,
+       "id": 2552,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 5,
+       "homeScore": 2,
+       "id": 2555,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 6,
+       "homeScore": 2,
+       "id": 2564,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 7,
+       "homeScore": 3,
+       "id": 2566,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      }
+     ],
+     "homeOrigin": "A2",
+     "homePlayerId": 5,
+     "homePlayerName": "Eddie Nilsson",
+     "homeScore": 4,
+     "homeSeed": 3,
+     "id": 1174,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 6,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 7,
+     "awayPlayerName": "Artem Matantsev",
+     "awayScore": 4,
+     "awaySeed": 11,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 2526,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 2527,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 2548,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 8,
+       "gameNumber": 4,
+       "homeScore": 1,
+       "id": 2549,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2550,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A14",
+     "homePlayerId": 64,
+     "homePlayerName": "Michal Tous",
+     "homeScore": 1,
+     "homeSeed": 27,
+     "id": 1175,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 2,
+     "position": 7,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 2,
+   "stageId": 453
+  },
+  {
+   "bandEndPlace": 32,
+   "bandSize": 32,
+   "bandStartPlace": 1,
+   "bestOf": 7,
+   "gamesToWin": 4,
+   "id": 545,
+   "matches": [
+    {
+     "awayOrigin": "B4",
+     "awayPlayerId": 13,
+     "awayPlayerName": "Edgars Naglis",
+     "awayScore": 4,
+     "awaySeed": 8,
+     "clinchedAt": 3,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2569,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 0,
+       "id": 2570,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 3,
+       "homeScore": 4,
+       "id": 2581,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 4,
+       "homeScore": 0,
+       "id": 2582,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 5,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A1",
+     "homePlayerId": 27,
+     "homePlayerName": "Hugo Lonnqvist",
+     "homeScore": 0,
+     "homeSeed": 1,
+     "id": 1176,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A3",
+     "awayPlayerId": 1,
+     "awayPlayerName": "Rainers Kalnins",
+     "awayScore": 4,
+     "awaySeed": 5,
+     "clinchedAt": 5,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 2572,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 2573,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 2576,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 4,
+       "homeScore": 3,
+       "id": 2577,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 5,
+       "homeScore": 4,
+       "id": 2584,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 6,
+       "homeScore": 1,
+       "id": 2587,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B2",
+     "homePlayerId": 17,
+     "homePlayerName": "Regnars Vazolins",
+     "homeScore": 2,
+     "homeSeed": 4,
+     "id": 1177,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 3,
+     "position": 1,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A12",
+     "awayPlayerId": 85,
+     "awayPlayerName": "Oleksandr Pylypenko",
+     "awayScore": 0,
+     "awaySeed": 23,
+     "clinchedAt": 3,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 6,
+       "id": 2571,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 2579,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 5,
+       "id": 2580,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 4,
+       "homeScore": 4,
+       "id": 2583,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 5,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B1",
+     "homePlayerId": 3,
+     "homePlayerName": "Edgars Caics",
+     "homeScore": 4,
+     "homeSeed": 2,
+     "id": 1178,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 2,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 7,
+     "awayPlayerName": "Artem Matantsev",
+     "awayScore": 4,
+     "awaySeed": 11,
+     "clinchedAt": 5,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 2574,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 2575,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 3,
+       "id": 2578,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 4,
+       "homeScore": 3,
+       "id": 2585,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 5,
+       "homeScore": 2,
+       "id": 2586,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 6,
+       "homeScore": 4,
+       "id": 2588,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A2",
+     "homePlayerId": 5,
+     "homePlayerName": "Eddie Nilsson",
+     "homeScore": 2,
+     "homeSeed": 3,
+     "id": 1179,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 3,
+     "position": 3,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 3,
+   "stageId": 453
+  },
+  {
+   "bandEndPlace": 32,
+   "bandSize": 32,
+   "bandStartPlace": 1,
+   "bestOf": 7,
+   "gamesToWin": 4,
+   "id": 546,
+   "matches": [
+    {
+     "awayOrigin": "A3",
+     "awayPlayerId": 1,
+     "awayPlayerName": "Rainers Kalnins",
+     "awayScore": 4,
+     "awaySeed": 5,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2590,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 2591,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 2594,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 4,
+       "homeScore": 5,
+       "id": 2596,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 8,
+       "gameNumber": 5,
+       "homeScore": 1,
+       "id": 2597,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B4",
+     "homePlayerId": 13,
+     "homePlayerName": "Edgars Naglis",
+     "homeScore": 1,
+     "homeSeed": 8,
+     "id": 1180,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 7,
+     "awayPlayerName": "Artem Matantsev",
+     "awayScore": 1,
+     "awaySeed": 11,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 2589,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 2592,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 6,
+       "id": 2593,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 4,
+       "homeScore": 2,
+       "id": 2595,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 5,
+       "homeScore": 5,
+       "id": 2598,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 6,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B1",
+     "homePlayerId": 3,
+     "homePlayerName": "Edgars Caics",
+     "homeScore": 4,
+     "homeSeed": 2,
+     "id": 1181,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 1,
+     "position": 1,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 4,
+   "stageId": 453
+  },
+  {
+   "bandEndPlace": 32,
+   "bandSize": 32,
+   "bandStartPlace": 1,
+   "bestOf": 7,
+   "gamesToWin": 4,
+   "id": 547,
+   "matches": [
+    {
+     "awayOrigin": "B1",
+     "awayPlayerId": 3,
+     "awayPlayerName": "Edgars Caics",
+     "awayScore": 4,
+     "awaySeed": 2,
+     "clinchedAt": 5,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2601,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 2603,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 2605,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 4,
+       "homeScore": 0,
+       "id": 2607,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 5,
+       "homeScore": 0,
+       "id": 2608,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 6,
+       "homeScore": 2,
+       "id": 2609,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 7,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A3",
+     "homePlayerId": 1,
+     "homePlayerName": "Rainers Kalnins",
+     "homeScore": 2,
+     "homeSeed": 5,
+     "id": 1182,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 5,
+   "stageId": 453
+  },
+  {
+   "bandEndPlace": 4,
+   "bandSize": 2,
+   "bandStartPlace": 3,
+   "bestOf": 5,
+   "gamesToWin": 3,
+   "id": 548,
+   "matches": [
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 7,
+     "awayPlayerName": "Artem Matantsev",
+     "awayScore": 2,
+     "awaySeed": 11,
+     "clinchedAt": 4,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2599,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 2600,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 6,
+       "id": 2602,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 4,
+       "homeScore": 1,
+       "id": 2604,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 5,
+       "homeScore": 3,
+       "id": 2606,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B4",
+     "homePlayerId": 13,
+     "homePlayerName": "Edgars Naglis",
+     "homeScore": 3,
+     "homeSeed": 8,
+     "id": 1183,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 453
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A1",
+   "playerId": 27,
+   "playerName": "Hugo Lonnqvist",
+   "seed": 1
+  },
+  {
+   "originLabel": "B1",
+   "playerId": 3,
+   "playerName": "Edgars Caics",
+   "seed": 2
+  },
+  {
+   "originLabel": "A2",
+   "playerId": 5,
+   "playerName": "Eddie Nilsson",
+   "seed": 3
+  },
+  {
+   "originLabel": "B2",
+   "playerId": 17,
+   "playerName": "Regnars Vazolins",
+   "seed": 4
+  },
+  {
+   "originLabel": "A3",
+   "playerId": 1,
+   "playerName": "Rainers Kalnins",
+   "seed": 5
+  },
+  {
+   "originLabel": "B3",
+   "playerId": 2,
+   "playerName": "Evgeniy Matantsev",
+   "seed": 6
+  },
+  {
+   "originLabel": "A4",
+   "playerId": 15,
+   "playerName": "Jekabs Rekis",
+   "seed": 7
+  },
+  {
+   "originLabel": "B4",
+   "playerId": 13,
+   "playerName": "Edgars Naglis",
+   "seed": 8
+  },
+  {
+   "originLabel": "A5",
+   "playerId": 32,
+   "playerName": "Henrijs Prokuratovs",
+   "seed": 9
+  },
+  {
+   "originLabel": "B5",
+   "playerId": 10,
+   "playerName": "Elvijs Silins",
+   "seed": 10
+  },
+  {
+   "originLabel": "A6",
+   "playerId": 7,
+   "playerName": "Artem Matantsev",
+   "seed": 11
+  },
+  {
+   "originLabel": "B6",
+   "playerId": 22,
+   "playerName": "Lukass Jurka",
+   "seed": 12
+  },
+  {
+   "originLabel": "A7",
+   "playerId": 23,
+   "playerName": "Krista Annija Lagzdina",
+   "seed": 13
+  },
+  {
+   "originLabel": "B7",
+   "playerId": 35,
+   "playerName": "Jiri Chylik ml.",
+   "seed": 14
+  },
+  {
+   "originLabel": "A8",
+   "playerId": 19,
+   "playerName": "Uno Osterman",
+   "seed": 15
+  },
+  {
+   "originLabel": "B8",
+   "playerId": 25,
+   "playerName": "Andris Liepins",
+   "seed": 16
+  },
+  {
+   "originLabel": "A9",
+   "playerId": 33,
+   "playerName": "Kristaps Naglis",
+   "seed": 17
+  },
+  {
+   "originLabel": "B9",
+   "playerId": 30,
+   "playerName": "Rolands Riekstins",
+   "seed": 18
+  },
+  {
+   "originLabel": "A10",
+   "playerId": 697,
+   "playerName": "Yevhen Levdansky",
+   "seed": 19
+  },
+  {
+   "originLabel": "B10",
+   "playerId": 18,
+   "playerName": "Valts Smagars",
+   "seed": 20
+  },
+  {
+   "originLabel": "A11",
+   "playerId": 69,
+   "playerName": "Krisjanis Zemnickis",
+   "seed": 21
+  },
+  {
+   "originLabel": "B11",
+   "playerId": 63,
+   "playerName": "Railends Kuhalskis",
+   "seed": 22
+  },
+  {
+   "originLabel": "A12",
+   "playerId": 85,
+   "playerName": "Oleksandr Pylypenko",
+   "seed": 23
+  },
+  {
+   "originLabel": "B12",
+   "playerId": 26,
+   "playerName": "Gints Lasmanis",
+   "seed": 24
+  },
+  {
+   "originLabel": "A13",
+   "playerId": 24,
+   "playerName": "Martin Madera",
+   "seed": 25
+  },
+  {
+   "originLabel": "B13",
+   "playerId": 36,
+   "playerName": "Emils Liepins",
+   "seed": 26
+  },
+  {
+   "originLabel": "A14",
+   "playerId": 64,
+   "playerName": "Michal Tous",
+   "seed": 27
+  },
+  {
+   "originLabel": "B14",
+   "playerId": 49,
+   "playerName": "Rudolfs Kamzols",
+   "seed": 28
+  },
+  {
+   "originLabel": "A15",
+   "playerId": 123,
+   "playerName": "Petr Fuchs",
+   "seed": 29
+  },
+  {
+   "originLabel": "B15",
+   "playerId": 117,
+   "playerName": "Jan Dryak",
+   "seed": 30
+  },
+  {
+   "originLabel": "A16",
+   "playerId": 122,
+   "playerName": "Martin Zenisek",
+   "seed": 31
+  },
+  {
+   "originLabel": "B16",
+   "playerId": 94,
+   "playerName": "Sergejs Mihejevs",
+   "seed": 32
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "divisionRank": 1,
+   "name": "Final-groups",
+   "stageId": 452
+  }
+ ],
+ "tournamentId": 48,
+ "tournamentName": "Riga Cup 2026",
+ "tournamentStages": [
+  {
+   "id": 436,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Qualification",
+   "status": "Finished"
+  },
+  {
+   "id": 437,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Groups",
+   "status": "Finished"
+  },
+  {
+   "id": 438,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "5. League",
+   "status": "Finished"
+  },
+  {
+   "id": 448,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "2nd League",
+   "status": "Finished"
+  },
+  {
+   "id": 449,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "3rd League",
+   "status": "Finished"
+  },
+  {
+   "id": 450,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "4th League",
+   "status": "Finished"
+  },
+  {
+   "id": 451,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Semi-Final groups",
+   "status": "Finished"
+  },
+  {
+   "id": 452,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Final-groups",
+   "status": "Finished"
+  },
+  {
+   "id": 453,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "PLAY-OFF",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}

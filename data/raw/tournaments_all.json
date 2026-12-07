@@ -618,14 +618,7 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "LAT",
-  "currentStages": [
-   {
-    "name": "PLAY-OFF",
-    "playedMatches": 0,
-    "stageId": 453,
-    "totalMatches": 31
-   }
-  ],
+  "currentStages": [],
   "effectiveOrganizerName": "Latvian Table Hockey Federation",
   "endDate": "2026-12-06T00:00:00Z",
   "id": 48,
@@ -636,7 +629,8 @@
   "organizerName": "Latvian Table Hockey Federation",
   "playerCount": 162,
   "startDate": "2026-12-05T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Edgars Caics"
  },
  {
   "bannerFromSeries": false,
@@ -1643,5 +1637,22 @@
   },
   "startDate": "2026-12-09T00:00:00Z",
   "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "LAT",
+  "currentStages": [],
+  "effectiveOrganizerName": "Valmieras novada GHK",
+  "id": 104,
+  "level": "Level6",
+  "location": "Matīši",
+  "name": "Matīšu pamatskolas čempionāts 2026",
+  "organizerId": 20,
+  "organizerName": "Valmieras novada GHK",
+  "playerCount": 8,
+  "startDate": "2026-12-07T00:00:00Z",
+  "status": "Completed"
  }
 ]
