@@ -1,0 +1,505 @@
+{
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-12-08T17:52:16.387222Z",
+ "cycles": 1,
+ "divisionRank": 2,
+ "field": {
+  "autoLockPaused": false,
+  "canUnlock": false,
+  "carryForwardResults": false,
+  "isSatisfied": true,
+  "rule": [
+   {
+    "groups": [],
+    "isRoster": false,
+    "placeFrom": 5,
+    "playerIds": [],
+    "stageId": 459,
+    "stageName": "Grunnspel"
+   }
+  ],
+  "samePlaceOrder": "ByGroup",
+  "slots": [],
+  "source": "Stage",
+  "status": "Locked",
+  "waiting": [
+   {
+    "clinchedCount": 0,
+    "groupLabel": "A",
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 21,
+    "stageId": 459,
+    "stageName": "Grunnspel",
+    "total": 21
+   },
+   {
+    "clinchedCount": 0,
+    "groupLabel": "B",
+    "hasUnresolvedTie": false,
+    "isComplete": true,
+    "isDrawn": true,
+    "isFinalPlaces": false,
+    "played": 28,
+    "stageId": 459,
+    "stageName": "Grunnspel",
+    "total": 28
+   }
+  ]
+ },
+ "groups": [],
+ "hasPlayingDependents": false,
+ "id": 461,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": true,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "Kamp om 9.plass",
+ "placementBands": [
+  {
+   "endPlace": 4,
+   "size": 2,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 2,
+   "startPlace": 3,
+   "status": "Available"
+  },
+  {
+   "endPlace": 7,
+   "size": 3,
+   "sourceBandStartPlace": 1,
+   "sourceRoundNumber": 1,
+   "startPlace": 5,
+   "status": "Generated"
+  }
+ ],
+ "playoffRounds": [
+  {
+   "bandEndPlace": 7,
+   "bandSize": 7,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 552,
+   "matches": [
+    {
+     "clinchedAt": -1,
+     "games": [
+      {
+       "gameNumber": 1,
+       "id": 0,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A5",
+     "homePlayerId": 1727,
+     "homePlayerName": "Julia Carina Gangsoy",
+     "homeSeed": 1,
+     "id": 1191,
+     "isBye": true,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A7",
+     "awayPlayerId": 2108,
+     "awayPlayerName": "Albin Holmin Brunvoll",
+     "awayScore": 0,
+     "awaySeed": 5,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2613,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B6",
+     "homePlayerId": 1961,
+     "homePlayerName": "Kanutte Holmin Brunvoll",
+     "homeScore": 1,
+     "homeSeed": 4,
+     "id": 1192,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 1,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B8",
+     "awayPlayerId": 7172,
+     "awayPlayerName": "Valentina Martinez-Eide",
+     "awayScore": 0,
+     "awaySeed": 7,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2615,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B5",
+     "homePlayerId": 1924,
+     "homePlayerName": "Laura Revheim",
+     "homeScore": 1,
+     "homeSeed": 2,
+     "id": 1193,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 2,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B7",
+     "awayPlayerId": 8038,
+     "awayPlayerName": "Kristine Eide",
+     "awayScore": 0,
+     "awaySeed": 6,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 6,
+       "id": 2616,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A6",
+     "homePlayerId": 1764,
+     "homePlayerName": "Tomas Hoven Skauge",
+     "homeScore": 1,
+     "homeSeed": 3,
+     "id": 1194,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 3,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 461
+  },
+  {
+   "bandEndPlace": 7,
+   "bandSize": 7,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 553,
+   "matches": [
+    {
+     "awayOrigin": "B6",
+     "awayPlayerId": 1961,
+     "awayPlayerName": "Kanutte Holmin Brunvoll",
+     "awayScore": 0,
+     "awaySeed": 4,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 2621,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A5",
+     "homePlayerId": 1727,
+     "homePlayerName": "Julia Carina Gangsoy",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 1195,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 1764,
+     "awayPlayerName": "Tomas Hoven Skauge",
+     "awayScore": 1,
+     "awaySeed": 3,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 2622,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B5",
+     "homePlayerId": 1924,
+     "homePlayerName": "Laura Revheim",
+     "homeScore": 0,
+     "homeSeed": 2,
+     "id": 1196,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 1,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 2,
+   "stageId": 461
+  },
+  {
+   "bandEndPlace": 7,
+   "bandSize": 7,
+   "bandStartPlace": 1,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 554,
+   "matches": [
+    {
+     "awayOrigin": "A6",
+     "awayPlayerId": 1764,
+     "awayPlayerName": "Tomas Hoven Skauge",
+     "awayScore": 0,
+     "awaySeed": 3,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 2625,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A5",
+     "homePlayerId": 1727,
+     "homePlayerName": "Julia Carina Gangsoy",
+     "homeScore": 1,
+     "homeSeed": 1,
+     "id": 1197,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 3,
+   "stageId": 461
+  },
+  {
+   "bandEndPlace": 7,
+   "bandSize": 3,
+   "bandStartPlace": 5,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 555,
+   "matches": [
+    {
+     "clinchedAt": -1,
+     "games": [
+      {
+       "gameNumber": 1,
+       "id": 0,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A7",
+     "homePlayerId": 2108,
+     "homePlayerName": "Albin Holmin Brunvoll",
+     "homeSeed": 5,
+     "id": 1198,
+     "isBye": true,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    },
+    {
+     "awayOrigin": "B8",
+     "awayPlayerId": 7172,
+     "awayPlayerName": "Valentina Martinez-Eide",
+     "awayScore": 1,
+     "awaySeed": 7,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 0,
+       "id": 2623,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "B7",
+     "homePlayerId": 8038,
+     "homePlayerName": "Kristine Eide",
+     "homeScore": 0,
+     "homeSeed": 6,
+     "id": 1199,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 1,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 1,
+   "stageId": 461
+  },
+  {
+   "bandEndPlace": 7,
+   "bandSize": 3,
+   "bandStartPlace": 5,
+   "bestOf": 1,
+   "gamesToWin": 1,
+   "id": 556,
+   "matches": [
+    {
+     "awayOrigin": "B8",
+     "awayPlayerId": 7172,
+     "awayPlayerName": "Valentina Martinez-Eide",
+     "awayScore": 0,
+     "awaySeed": 7,
+     "clinchedAt": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 2624,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homeOrigin": "A7",
+     "homePlayerId": 2108,
+     "homePlayerName": "Albin Holmin Brunvoll",
+     "homeScore": 1,
+     "homeSeed": 5,
+     "id": 1200,
+     "isBye": false,
+     "isCompleted": true,
+     "overtimeGames": 0,
+     "position": 0,
+     "walkover": "None"
+    }
+   ],
+   "roundNumber": 2,
+   "stageId": 461
+  }
+ ],
+ "playoffSeeds": [
+  {
+   "originLabel": "A5",
+   "playerId": 1727,
+   "playerName": "Julia Carina Gangsoy",
+   "seed": 1
+  },
+  {
+   "originLabel": "B5",
+   "playerId": 1924,
+   "playerName": "Laura Revheim",
+   "seed": 2
+  },
+  {
+   "originLabel": "A6",
+   "playerId": 1764,
+   "playerName": "Tomas Hoven Skauge",
+   "seed": 3
+  },
+  {
+   "originLabel": "B6",
+   "playerId": 1961,
+   "playerName": "Kanutte Holmin Brunvoll",
+   "seed": 4
+  },
+  {
+   "originLabel": "A7",
+   "playerId": 2108,
+   "playerName": "Albin Holmin Brunvoll",
+   "seed": 5
+  },
+  {
+   "originLabel": "B7",
+   "playerId": 8038,
+   "playerName": "Kristine Eide",
+   "seed": 6
+  },
+  {
+   "originLabel": "B8",
+   "playerId": 7172,
+   "playerName": "Valentina Martinez-Eide",
+   "seed": 7
+  }
+ ],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": "Grunnspel",
+   "stageId": 459
+  }
+ ],
+ "tournamentId": 102,
+ "tournamentName": "Bergensliga Autumn 2026 #16",
+ "tournamentStages": [
+  {
+   "id": 459,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grunnspel",
+   "status": "Finished"
+  },
+  {
+   "id": 460,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Sluttspel",
+   "status": "Finished"
+  },
+  {
+   "id": 461,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Kamp om 9.plass",
+   "status": "Finished"
+  }
+ ],
+ "type": "Playoff",
+ "typeDisplayName": "Playoff"
+}
