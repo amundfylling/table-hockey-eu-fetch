@@ -739,7 +739,7 @@
   "level": "Level4",
   "location": "Буде оголошено пізніше, м. Київ",
   "name": "Другий етап ВЧУ сезону 2026/2027",
-  "playerCount": 2,
+  "playerCount": 3,
   "startDate": "2027-02-20T00:00:00Z",
   "status": "Planned"
  },
@@ -1616,14 +1616,7 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "NOR",
-  "currentStages": [
-   {
-    "name": "Grunnspill",
-    "playedMatches": 0,
-    "stageId": 462,
-    "totalMatches": 40
-   }
-  ],
+  "currentStages": [],
   "effectiveOrganizerName": "Jærligaen i Bordhockey",
   "endDate": "2026-12-09T00:00:00Z",
   "id": 103,
@@ -1644,7 +1637,8 @@
    "weight": 1
   },
   "startDate": "2026-12-09T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Magnus Klippen"
  },
  {
   "bannerFromSeries": false,
@@ -1661,36 +1655,8 @@
   "organizerName": "Valmieras novada GHK",
   "playerCount": 8,
   "startDate": "2026-12-07T00:00:00Z",
-  "status": "Completed"
- },
- {
-  "bannerFromSeries": true,
-  "bannerUrl": "/api/series/1/banner?v=9ac6bd0f55f247329cddef135aec7e09",
-  "canEdit": false,
-  "canSetScores": false,
-  "country": "NOR",
-  "currentStages": [],
-  "effectiveOrganizerName": "Jærligaen i Bordhockey",
-  "endDate": "2026-12-12T00:00:00Z",
-  "id": 105,
-  "level": "Level5",
-  "location": "Aula, Bygg C, Frøyland Skule., Kvernaland",
-  "name": "Jærliga 2026/27 # 20",
-  "organizerId": 3,
-  "organizerName": "Jærligaen i Bordhockey",
-  "playerCount": 0,
-  "seriesInfo": {
-   "color": "#15803d",
-   "hasCustomName": false,
-   "number": 20,
-   "seasonId": 1,
-   "seasonLabel": "2026/27",
-   "seriesId": 1,
-   "seriesName": "Jærliga",
-   "weight": 1
-  },
-  "startDate": "2026-12-12T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Kristers Niklāvs Kjaspers"
  },
  {
   "bannerFromSeries": false,
