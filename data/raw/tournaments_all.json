@@ -1672,7 +1672,36 @@
   "name": "Valmieras čempionāts 2026",
   "organizerId": 20,
   "organizerName": "Valmieras novada GHK",
-  "playerCount": 16,
+  "playerCount": 18,
+  "startDate": "2026-12-12T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": true,
+  "bannerUrl": "/api/series/1/banner?v=9ac6bd0f55f247329cddef135aec7e09",
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Jærligaen i Bordhockey",
+  "endDate": "2026-12-12T00:00:00Z",
+  "id": 107,
+  "level": "Level5",
+  "location": "Aula, Bygg C, Frøyland Skule., Kvernaland",
+  "name": "Jærliga 2026/27 # 20",
+  "organizerId": 3,
+  "organizerName": "Jærligaen i Bordhockey",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#15803d",
+   "hasCustomName": false,
+   "number": 20,
+   "seasonId": 1,
+   "seasonLabel": "2026/27",
+   "seriesId": 1,
+   "seriesName": "Jærliga",
+   "weight": 1
+  },
   "startDate": "2026-12-12T00:00:00Z",
   "status": "Planned"
  }
