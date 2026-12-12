@@ -1,0 +1,2362 @@
+{
+ "bestOf": 3,
+ "canEdit": false,
+ "canSetScores": false,
+ "createdAt": "2026-12-12T10:14:17.507964Z",
+ "cycles": 1,
+ "divisionRank": 1,
+ "groupCount": 1,
+ "groups": [
+  {
+   "cutLines": [],
+   "cutLinesFromRules": false,
+   "cutSegments": [],
+   "id": 469,
+   "label": "A",
+   "matches": [
+    {
+     "awayPlayerId": 1,
+     "awayPlayerName": "Rainers Kalnins",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 7,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 278,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 14,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 279,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 342,
+     "homePlayerName": "Edgars Garancs",
+     "homeScore": 0,
+     "id": 45044,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 63,
+     "awayPlayerName": "Railends Kuhalskis",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 7,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 280,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 281,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 282,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 173,
+     "homePlayerName": "Patriks Strods",
+     "homeScore": 1,
+     "id": 45045,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 54,
+     "awayPlayerName": "Mikus Saulitis",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 0,
+       "id": 283,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 0,
+       "id": 284,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 432,
+     "homePlayerName": "Ernests Kalnins",
+     "homeScore": 0,
+     "id": 45046,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 267,
+     "awayPlayerName": "Krisjanis Kurzemnieks",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 285,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 286,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 287,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 269,
+     "homePlayerName": "Darta Vesele",
+     "homeScore": 1,
+     "id": 45047,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 80,
+     "awayPlayerName": "Janis Kalnevics",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 288,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 289,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 287,
+     "homePlayerName": "Agris Pavars",
+     "homeScore": 0,
+     "id": 45048,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": true,
+     "isNotPlayed": false,
+     "roundNumber": 0,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 54,
+     "awayPlayerName": "Mikus Saulitis",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 302,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 303,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 1,
+     "homePlayerName": "Rainers Kalnins",
+     "homeScore": 2,
+     "id": 45049,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 63,
+     "awayPlayerName": "Railends Kuhalskis",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 304,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 305,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 269,
+     "homePlayerName": "Darta Vesele",
+     "homeScore": 0,
+     "id": 45050,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 342,
+     "awayPlayerName": "Edgars Garancs",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 306,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 7,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 307,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 267,
+     "homePlayerName": "Krisjanis Kurzemnieks",
+     "homeScore": 0,
+     "id": 45051,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 80,
+     "awayPlayerName": "Janis Kalnevics",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 308,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 309,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 432,
+     "homePlayerName": "Ernests Kalnins",
+     "homeScore": 0,
+     "id": 45052,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 173,
+     "awayPlayerName": "Patriks Strods",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 310,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 311,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 287,
+     "homePlayerName": "Agris Pavars",
+     "homeScore": 0,
+     "id": 45053,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 1,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 432,
+     "awayPlayerName": "Ernests Kalnins",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 6,
+       "id": 312,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 7,
+       "id": 313,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 63,
+     "homePlayerName": "Railends Kuhalskis",
+     "homeScore": 2,
+     "id": 45054,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 54,
+     "awayPlayerName": "Mikus Saulitis",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 314,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 315,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 342,
+     "homePlayerName": "Edgars Garancs",
+     "homeScore": 0,
+     "id": 45055,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 173,
+     "awayPlayerName": "Patriks Strods",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 316,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 317,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 1,
+     "homePlayerName": "Rainers Kalnins",
+     "homeScore": 2,
+     "id": 45056,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 287,
+     "awayPlayerName": "Agris Pavars",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 318,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 319,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 267,
+     "homePlayerName": "Krisjanis Kurzemnieks",
+     "homeScore": 0,
+     "id": 45057,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 269,
+     "awayPlayerName": "Darta Vesele",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 320,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 321,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 80,
+     "homePlayerName": "Janis Kalnevics",
+     "homeScore": 2,
+     "id": 45058,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 2,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 80,
+     "awayPlayerName": "Janis Kalnevics",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 322,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 323,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 342,
+     "homePlayerName": "Edgars Garancs",
+     "homeScore": 0,
+     "id": 45059,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1,
+     "awayPlayerName": "Rainers Kalnins",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 324,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 9,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 325,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 326,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 287,
+     "homePlayerName": "Agris Pavars",
+     "homeScore": 1,
+     "id": 45060,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 269,
+     "awayPlayerName": "Darta Vesele",
+     "awayScore": 1,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 327,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 328,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 5,
+       "id": 329,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 54,
+     "homePlayerName": "Mikus Saulitis",
+     "homeScore": 2,
+     "id": 45061,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 173,
+     "awayPlayerName": "Patriks Strods",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 330,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 2,
+       "homeScore": 0,
+       "id": 331,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 432,
+     "homePlayerName": "Ernests Kalnins",
+     "homeScore": 0,
+     "id": 45062,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 267,
+     "awayPlayerName": "Krisjanis Kurzemnieks",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 332,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 8,
+       "id": 333,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 63,
+     "homePlayerName": "Railends Kuhalskis",
+     "homeScore": 2,
+     "id": 45063,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 3,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 342,
+     "awayPlayerName": "Edgars Garancs",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 334,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 335,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 173,
+     "homePlayerName": "Patriks Strods",
+     "homeScore": 2,
+     "id": 45064,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 4,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 267,
+     "awayPlayerName": "Krisjanis Kurzemnieks",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 336,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 337,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 80,
+     "homePlayerName": "Janis Kalnevics",
+     "homeScore": 2,
+     "id": 45065,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 4,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 54,
+     "awayPlayerName": "Mikus Saulitis",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 338,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 339,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 287,
+     "homePlayerName": "Agris Pavars",
+     "homeScore": 0,
+     "id": 45066,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 4,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1,
+     "awayPlayerName": "Rainers Kalnins",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 340,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 341,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 9,
+       "gameNumber": 3,
+       "homeScore": 0,
+       "id": 342,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 63,
+     "homePlayerName": "Railends Kuhalskis",
+     "homeScore": 1,
+     "id": 45067,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 4,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 432,
+     "awayPlayerName": "Ernests Kalnins",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 343,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 0,
+       "id": 344,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 269,
+     "homePlayerName": "Darta Vesele",
+     "homeScore": 0,
+     "id": 45068,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 4,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 287,
+     "awayPlayerName": "Agris Pavars",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 345,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 346,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 63,
+     "homePlayerName": "Railends Kuhalskis",
+     "homeScore": 2,
+     "id": 45069,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 5,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 432,
+     "awayPlayerName": "Ernests Kalnins",
+     "awayScore": 1,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 347,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 1,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 348,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 3,
+       "homeScore": 4,
+       "id": 349,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 267,
+     "homePlayerName": "Krisjanis Kurzemnieks",
+     "homeScore": 2,
+     "id": 45070,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 5,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 80,
+     "awayPlayerName": "Janis Kalnevics",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 350,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 351,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 352,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      }
+     ],
+     "homePlayerId": 1,
+     "homePlayerName": "Rainers Kalnins",
+     "homeScore": 1,
+     "id": 45071,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 5,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 342,
+     "awayPlayerName": "Edgars Garancs",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 353,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 354,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 269,
+     "homePlayerName": "Darta Vesele",
+     "homeScore": 0,
+     "id": 45072,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 5,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 173,
+     "awayPlayerName": "Patriks Strods",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 355,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 356,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 357,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      }
+     ],
+     "homePlayerId": 54,
+     "homePlayerName": "Mikus Saulitis",
+     "homeScore": 1,
+     "id": 45073,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 5,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 269,
+     "awayPlayerName": "Darta Vesele",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 6,
+       "id": 455,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 456,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 173,
+     "homePlayerName": "Patriks Strods",
+     "homeScore": 2,
+     "id": 45074,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 6,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 287,
+     "awayPlayerName": "Agris Pavars",
+     "awayScore": 1,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 457,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 3,
+       "id": 458,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 3,
+       "homeScore": 3,
+       "id": 459,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 342,
+     "homePlayerName": "Edgars Garancs",
+     "homeScore": 2,
+     "id": 45075,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 6,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 63,
+     "awayPlayerName": "Railends Kuhalskis",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 460,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 6,
+       "id": 461,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 5,
+       "gameNumber": 3,
+       "homeScore": 2,
+       "id": 462,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 80,
+     "homePlayerName": "Janis Kalnevics",
+     "homeScore": 1,
+     "id": 45076,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 6,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 54,
+     "awayPlayerName": "Mikus Saulitis",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 4,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 463,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 464,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 267,
+     "homePlayerName": "Krisjanis Kurzemnieks",
+     "homeScore": 0,
+     "id": 45077,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 6,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1,
+     "awayPlayerName": "Rainers Kalnins",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 6,
+       "gameNumber": 1,
+       "homeScore": 0,
+       "id": 465,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 6,
+       "gameNumber": 2,
+       "homeScore": 0,
+       "id": 466,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 432,
+     "homePlayerName": "Ernests Kalnins",
+     "homeScore": 0,
+     "id": 45078,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 6,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 1,
+     "awayPlayerName": "Rainers Kalnins",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 445,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 446,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 267,
+     "homePlayerName": "Krisjanis Kurzemnieks",
+     "homeScore": 0,
+     "id": 45079,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 7,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 173,
+     "awayPlayerName": "Patriks Strods",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 447,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 448,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 80,
+     "homePlayerName": "Janis Kalnevics",
+     "homeScore": 2,
+     "id": 45080,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 7,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 432,
+     "awayPlayerName": "Ernests Kalnins",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 449,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 450,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 342,
+     "homePlayerName": "Edgars Garancs",
+     "homeScore": 2,
+     "id": 45081,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 7,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 269,
+     "awayPlayerName": "Darta Vesele",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 451,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 452,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 287,
+     "homePlayerName": "Agris Pavars",
+     "homeScore": 2,
+     "id": 45082,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 7,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 63,
+     "awayPlayerName": "Railends Kuhalskis",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 2,
+       "gameNumber": 1,
+       "homeScore": 4,
+       "id": 453,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 4,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 454,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 54,
+     "homePlayerName": "Mikus Saulitis",
+     "homeScore": 2,
+     "id": 45083,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 7,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 287,
+     "awayPlayerName": "Agris Pavars",
+     "awayScore": 1,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 1,
+       "id": 467,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 468,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 3,
+       "homeScore": 1,
+       "id": 469,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      }
+     ],
+     "homePlayerId": 432,
+     "homePlayerName": "Ernests Kalnins",
+     "homeScore": 2,
+     "id": 45084,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 8,
+     "tableNumber": 1,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 269,
+     "awayPlayerName": "Darta Vesele",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 0,
+       "gameNumber": 1,
+       "homeScore": 3,
+       "id": 470,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 5,
+       "id": 471,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 1,
+     "homePlayerName": "Rainers Kalnins",
+     "homeScore": 2,
+     "id": 45085,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 8,
+     "tableNumber": 2,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 267,
+     "awayPlayerName": "Krisjanis Kurzemnieks",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 5,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 472,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 3,
+       "gameNumber": 2,
+       "homeScore": 2,
+       "id": 473,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 173,
+     "homePlayerName": "Patriks Strods",
+     "homeScore": 0,
+     "id": 45086,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 8,
+     "tableNumber": 3,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 80,
+     "awayPlayerName": "Janis Kalnevics",
+     "awayScore": 2,
+     "games": [
+      {
+       "awayScore": 3,
+       "gameNumber": 1,
+       "homeScore": 2,
+       "id": 474,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 2,
+       "gameNumber": 2,
+       "homeScore": 1,
+       "id": 475,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": true
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 54,
+     "homePlayerName": "Mikus Saulitis",
+     "homeScore": 0,
+     "id": 45087,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 8,
+     "tableNumber": 4,
+     "walkover": "None",
+     "wentToOvertime": false
+    },
+    {
+     "awayPlayerId": 342,
+     "awayPlayerName": "Edgars Garancs",
+     "awayScore": 0,
+     "games": [
+      {
+       "awayScore": 1,
+       "gameNumber": 1,
+       "homeScore": 5,
+       "id": 476,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "awayScore": 0,
+       "gameNumber": 2,
+       "homeScore": 4,
+       "id": 477,
+       "isBeyondClinch": false,
+       "isDrawn": false,
+       "wentToOvertime": false
+      },
+      {
+       "gameNumber": 3,
+       "id": 0,
+       "isBeyondClinch": true,
+       "isDrawn": false,
+       "wentToOvertime": false
+      }
+     ],
+     "homePlayerId": 63,
+     "homePlayerName": "Railends Kuhalskis",
+     "homeScore": 2,
+     "id": 45088,
+     "isBox": false,
+     "isBye": false,
+     "isCarriedForward": false,
+     "isNotPlayed": false,
+     "roundNumber": 8,
+     "tableNumber": 5,
+     "walkover": "None",
+     "wentToOvertime": false
+    }
+   ],
+   "players": [
+    {
+     "playerId": 1,
+     "playerIthfId": 655257,
+     "playerName": "Rainers Kalnins",
+     "playerRank": 1,
+     "seedPosition": 1
+    },
+    {
+     "playerId": 63,
+     "playerIthfId": 666266,
+     "playerName": "Railends Kuhalskis",
+     "playerRank": 44,
+     "seedPosition": 2
+    },
+    {
+     "playerId": 54,
+     "playerIthfId": 200244,
+     "playerName": "Mikus Saulitis",
+     "playerRank": 65,
+     "seedPosition": 3
+    },
+    {
+     "playerId": 267,
+     "playerIthfId": 664911,
+     "playerName": "Krisjanis Kurzemnieks",
+     "playerRank": 196,
+     "seedPosition": 4
+    },
+    {
+     "playerId": 80,
+     "playerIthfId": 200104,
+     "playerName": "Janis Kalnevics",
+     "playerRank": 150,
+     "seedPosition": 5
+    },
+    {
+     "playerId": 342,
+     "playerIthfId": 676801,
+     "playerName": "Edgars Garancs",
+     "playerRank": 155,
+     "seedPosition": 6
+    },
+    {
+     "playerId": 173,
+     "playerIthfId": 666475,
+     "playerName": "Patriks Strods",
+     "playerRank": 154,
+     "seedPosition": 7
+    },
+    {
+     "playerId": 432,
+     "playerIthfId": 672437,
+     "playerName": "Ernests Kalnins",
+     "playerRank": 390,
+     "seedPosition": 8
+    },
+    {
+     "playerId": 269,
+     "playerIthfId": 673169,
+     "playerName": "Darta Vesele",
+     "playerRank": 246,
+     "seedPosition": 9
+    },
+    {
+     "playerId": 287,
+     "playerIthfId": 675560,
+     "playerName": "Agris Pavars",
+     "playerRank": 209,
+     "seedPosition": 10
+    }
+   ],
+   "stageId": 483,
+   "standings": [
+    {
+     "draws": 0,
+     "gamesLost": 3,
+     "gamesWon": 17,
+     "goalDifference": 21,
+     "goalsAgainst": 42,
+     "goalsFor": 63,
+     "isManual": false,
+     "losses": 1,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 80,
+     "playerName": "Janis Kalnevics",
+     "points": 16,
+     "position": 1,
+     "tieUnresolved": false,
+     "wins": 8
+    },
+    {
+     "draws": 0,
+     "gamesLost": 4,
+     "gamesWon": 17,
+     "goalDifference": 70,
+     "goalsAgainst": 39,
+     "goalsFor": 109,
+     "isManual": false,
+     "losses": 1,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 1,
+     "playerName": "Rainers Kalnins",
+     "points": 16,
+     "position": 2,
+     "tieUnresolved": false,
+     "wins": 8
+    },
+    {
+     "draws": 0,
+     "gamesLost": 6,
+     "gamesWon": 15,
+     "goalDifference": 27,
+     "goalsAgainst": 66,
+     "goalsFor": 93,
+     "isManual": false,
+     "losses": 2,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 63,
+     "playerName": "Railends Kuhalskis",
+     "points": 14,
+     "position": 3,
+     "tieUnresolved": false,
+     "wins": 7
+    },
+    {
+     "draws": 0,
+     "gamesLost": 7,
+     "gamesWon": 13,
+     "goalDifference": 21,
+     "goalsAgainst": 47,
+     "goalsFor": 68,
+     "isManual": false,
+     "losses": 3,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 54,
+     "playerName": "Mikus Saulitis",
+     "points": 12,
+     "position": 4,
+     "tieUnresolved": false,
+     "wins": 6
+    },
+    {
+     "draws": 0,
+     "gamesLost": 9,
+     "gamesWon": 11,
+     "goalDifference": 5,
+     "goalsAgainst": 65,
+     "goalsFor": 70,
+     "isManual": false,
+     "losses": 4,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 173,
+     "playerName": "Patriks Strods",
+     "points": 10,
+     "position": 5,
+     "tieUnresolved": false,
+     "wins": 5
+    },
+    {
+     "draws": 0,
+     "gamesLost": 11,
+     "gamesWon": 8,
+     "goalDifference": -22,
+     "goalsAgainst": 70,
+     "goalsFor": 48,
+     "isManual": false,
+     "losses": 5,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 342,
+     "playerName": "Edgars Garancs",
+     "points": 8,
+     "position": 6,
+     "tieUnresolved": false,
+     "wins": 4
+    },
+    {
+     "draws": 0,
+     "gamesLost": 14,
+     "gamesWon": 6,
+     "goalDifference": -11,
+     "goalsAgainst": 64,
+     "goalsFor": 53,
+     "isManual": false,
+     "losses": 6,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 267,
+     "playerName": "Krisjanis Kurzemnieks",
+     "points": 6,
+     "position": 7,
+     "tieUnresolved": false,
+     "wins": 3
+    },
+    {
+     "draws": 0,
+     "gamesLost": 15,
+     "gamesWon": 5,
+     "goalDifference": -47,
+     "goalsAgainst": 66,
+     "goalsFor": 19,
+     "isManual": false,
+     "losses": 7,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 432,
+     "playerName": "Ernests Kalnins",
+     "points": 4,
+     "position": 8,
+     "tieUnresolved": false,
+     "wins": 2
+    },
+    {
+     "draws": 0,
+     "gamesLost": 14,
+     "gamesWon": 7,
+     "goalDifference": -23,
+     "goalsAgainst": 69,
+     "goalsFor": 46,
+     "isManual": false,
+     "losses": 7,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 287,
+     "playerName": "Agris Pavars",
+     "points": 4,
+     "position": 9,
+     "tieUnresolved": false,
+     "wins": 2
+    },
+    {
+     "draws": 0,
+     "gamesLost": 18,
+     "gamesWon": 2,
+     "goalDifference": -41,
+     "goalsAgainst": 82,
+     "goalsFor": 41,
+     "isManual": false,
+     "losses": 9,
+     "overtimeLosses": 0,
+     "overtimeWins": 0,
+     "played": 9,
+     "playerId": 269,
+     "playerName": "Darta Vesele",
+     "points": 0,
+     "position": 10,
+     "tieUnresolved": false,
+     "wins": 0
+    }
+   ]
+  }
+ ],
+ "hasPlayingDependents": false,
+ "id": 483,
+ "isAwaitingField": false,
+ "isForFun": false,
+ "isPlayoffDrawLocked": false,
+ "isTournamentArchived": false,
+ "isTournamentFinished": true,
+ "name": "1. Līga",
+ "placementBands": [],
+ "playoffRounds": [],
+ "playoffSeeds": [],
+ "roundRobinSchedule": "Standard",
+ "scoringSystem": "Standard",
+ "sources": [
+  {
+   "name": "Grupas",
+   "stageId": 477
+  }
+ ],
+ "tournamentId": 109,
+ "tournamentName": "Incukalns Challenge 2026",
+ "tournamentPlayerNames": [
+  "Rainers Kalnins",
+  "Mikus Saulitis",
+  "Railends Kuhalskis",
+  "Sandis Kalnins",
+  "Janis Kalnevics",
+  "Roberts Kerns",
+  "Ivars Kirsis",
+  "Maris Kirsis",
+  "Patriks Strods",
+  "Rainers Martuzans",
+  "Aigars Romals",
+  "Rainers Neija",
+  "Ilze Kirse",
+  "Krisjanis Kurzemnieks",
+  "Darta Vesele",
+  "Agris Pavars",
+  "Edgars Garancs",
+  "Ernests Kalnins",
+  "Asnate Kocere",
+  "Matiss Zimba",
+  "Roberts Meijers",
+  "Martins Masulis",
+  "Annija Garanca",
+  "Rodrigo Klavins",
+  "Emils Vitols"
+ ],
+ "tournamentStages": [
+  {
+   "id": 477,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "Grupas",
+   "status": "Finished"
+  },
+  {
+   "id": 483,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "1. Līga",
+   "status": "Finished"
+  },
+  {
+   "id": 484,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "2. Līga",
+   "status": "Finished"
+  },
+  {
+   "id": 485,
+   "isAwaitingField": false,
+   "isForFun": false,
+   "name": "3. Līga",
+   "status": "Finished"
+  }
+ ],
+ "type": "RoundRobin",
+ "typeDisplayName": "Round Robin"
+}

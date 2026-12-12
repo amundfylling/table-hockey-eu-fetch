@@ -996,7 +996,7 @@
   "name": "Kretsmesterskap Jæren 2026",
   "organizerId": 3,
   "organizerName": "Jærligaen i Bordhockey",
-  "playerCount": 12,
+  "playerCount": 15,
   "seriesInfo": {
    "color": "#15803d",
    "hasCustomName": true,
@@ -1008,7 +1008,8 @@
    "weight": 1
   },
   "startDate": "2026-12-12T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Magnus Klippen"
  },
  {
   "bannerFromSeries": false,
@@ -1672,37 +1673,56 @@
   "name": "Valmieras čempionāts 2026",
   "organizerId": 20,
   "organizerName": "Valmieras novada GHK",
-  "playerCount": 18,
+  "playerCount": 17,
   "startDate": "2026-12-12T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Nauris Krumins"
  },
  {
-  "bannerFromSeries": true,
-  "bannerUrl": "/api/series/1/banner?v=9ac6bd0f55f247329cddef135aec7e09",
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "LAT",
+  "currentStages": [],
+  "effectiveOrganizerName": "Inčukalna GHK",
+  "endDate": "2026-12-12T00:00:00Z",
+  "id": 109,
+  "level": "Level5",
+  "location": "Inčukalna Sporta centrs",
+  "name": "Incukalns Challenge 2026",
+  "organizerId": 6,
+  "organizerName": "Inčukalna GHK",
+  "playerCount": 25,
+  "startDate": "2026-12-12T00:00:00Z",
+  "status": "Completed",
+  "winnerName": "Janis Kalnevics"
+ },
+ {
+  "bannerFromSeries": false,
   "canEdit": false,
   "canSetScores": false,
   "country": "NOR",
   "currentStages": [],
-  "effectiveOrganizerName": "Jærligaen i Bordhockey",
-  "endDate": "2026-12-12T00:00:00Z",
-  "id": 107,
+  "effectiveOrganizerName": "Bergensligaen",
+  "endDate": "2026-12-15T00:00:00Z",
+  "id": 110,
   "level": "Level5",
-  "location": "Aula, Bygg C, Frøyland Skule., Kvernaland",
-  "name": "Jærliga 2026/27 # 20",
-  "organizerId": 3,
-  "organizerName": "Jærligaen i Bordhockey",
+  "location": "Bergen",
+  "name": "Bergensliga Autumn 2026 #17",
+  "organizerId": 8,
+  "organizerName": "Bergensligaen",
   "playerCount": 0,
   "seriesInfo": {
-   "color": "#15803d",
+   "color": "#0f766e",
    "hasCustomName": false,
-   "number": 20,
-   "seasonId": 1,
-   "seasonLabel": "2026/27",
-   "seriesId": 1,
-   "seriesName": "Jærliga",
+   "number": 17,
+   "seasonId": 3,
+   "seasonLabel": "Autumn 2026",
+   "seriesId": 4,
+   "seriesName": "Bergensliga",
    "weight": 1
   },
-  "startDate": "2026-12-12T00:00:00Z",
+  "startDate": "2026-12-15T00:00:00Z",
   "status": "Planned"
  }
 ]
