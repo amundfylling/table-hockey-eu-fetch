@@ -786,7 +786,8 @@
   "name": "Estonian Cup 2026",
   "playerCount": 12,
   "startDate": "2026-12-13T00:00:00Z",
-  "status": "Ongoing"
+  "status": "Completed",
+  "winnerName": "Timur Rimski"
  },
  {
   "bannerFromSeries": false,
@@ -1723,6 +1724,23 @@
    "weight": 1
   },
   "startDate": "2026-12-15T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "currentStages": [],
+  "effectiveOrganizerName": "Incukalns THC",
+  "endDate": "2026-12-14T00:00:00Z",
+  "id": 113,
+  "level": "Level6",
+  "location": "Inčukalns sports Center ",
+  "name": "Inčukalns 14.12.2026 (1min tournament)",
+  "organizerId": 14,
+  "organizerName": "Incukalns THC",
+  "playerCount": 7,
+  "startDate": "2026-12-14T00:00:00Z",
   "status": "Planned"
  }
 ]
