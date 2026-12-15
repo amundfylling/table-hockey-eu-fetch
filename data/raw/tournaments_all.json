@@ -1712,7 +1712,7 @@
   "name": "Bergensliga Autumn 2026 #17",
   "organizerId": 8,
   "organizerName": "Bergensligaen",
-  "playerCount": 0,
+  "playerCount": 8,
   "seriesInfo": {
    "color": "#0f766e",
    "hasCustomName": false,
@@ -1724,7 +1724,8 @@
    "weight": 1
   },
   "startDate": "2026-12-15T00:00:00Z",
-  "status": "Planned"
+  "status": "Completed",
+  "winnerName": "Daniel Nygard"
  },
  {
   "bannerFromSeries": false,
