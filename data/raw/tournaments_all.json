@@ -1743,5 +1743,23 @@
   "playerCount": 7,
   "startDate": "2026-12-14T00:00:00Z",
   "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "LAT",
+  "currentStages": [],
+  "effectiveOrganizerName": "Latvian Table Hockey Federation",
+  "id": 114,
+  "level": "Level6",
+  "location": "Riga",
+  "name": "GHK Altona Christmas Special",
+  "organizerId": 13,
+  "organizerName": "Latvian Table Hockey Federation",
+  "playerCount": 11,
+  "startDate": "2026-12-17T00:00:00Z",
+  "status": "Completed",
+  "winnerName": "Jekabs Rekis"
  }
 ]
