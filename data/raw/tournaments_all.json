@@ -1761,5 +1761,61 @@
   "startDate": "2026-12-17T00:00:00Z",
   "status": "Completed",
   "winnerName": "Jekabs Rekis"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Bergensligaen",
+  "endDate": "2026-12-22T00:00:00Z",
+  "id": 116,
+  "level": "Level5",
+  "location": "Bergen",
+  "name": "Bergensliga Autumn 2026 #18",
+  "organizerId": 8,
+  "organizerName": "Bergensligaen",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#0f766e",
+   "hasCustomName": false,
+   "number": 18,
+   "seasonId": 3,
+   "seasonLabel": "Autumn 2026",
+   "seriesId": 4,
+   "seriesName": "Bergensliga",
+   "weight": 1
+  },
+  "startDate": "2026-12-22T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "currentStages": [],
+  "effectiveOrganizerName": "Latvian Table Hockey Federation",
+  "id": 117,
+  "level": "Level6",
+  "location": "Rīga",
+  "name": "GHK Altona Ziemassvētku komandu turnīrs",
+  "playerCount": 0,
+  "startDate": "2026-12-19T00:00:00Z",
+  "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "currentStages": [],
+  "effectiveOrganizerName": "Latvian Table Hockey Federation",
+  "id": 118,
+  "level": "Level6",
+  "location": "Rīga",
+  "name": "GHK Altona Ziemassvētku komandu turnīrs iesācējiem",
+  "playerCount": 0,
+  "startDate": "2026-12-19T00:00:00Z",
+  "status": "Planned"
  }
 ]
