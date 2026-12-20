@@ -1789,33 +1789,5 @@
   },
   "startDate": "2026-12-22T00:00:00Z",
   "status": "Planned"
- },
- {
-  "bannerFromSeries": false,
-  "canEdit": false,
-  "canSetScores": false,
-  "currentStages": [],
-  "effectiveOrganizerName": "Latvian Table Hockey Federation",
-  "id": 117,
-  "level": "Level6",
-  "location": "Rīga",
-  "name": "GHK Altona Ziemassvētku komandu turnīrs",
-  "playerCount": 0,
-  "startDate": "2026-12-19T00:00:00Z",
-  "status": "Planned"
- },
- {
-  "bannerFromSeries": false,
-  "canEdit": false,
-  "canSetScores": false,
-  "currentStages": [],
-  "effectiveOrganizerName": "Latvian Table Hockey Federation",
-  "id": 118,
-  "level": "Level6",
-  "location": "Rīga",
-  "name": "GHK Altona Ziemassvētku komandu turnīrs iesācējiem",
-  "playerCount": 0,
-  "startDate": "2026-12-19T00:00:00Z",
-  "status": "Planned"
  }
 ]
