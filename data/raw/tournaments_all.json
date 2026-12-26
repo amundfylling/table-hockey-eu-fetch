@@ -1789,5 +1789,33 @@
   },
   "startDate": "2026-12-22T00:00:00Z",
   "status": "Planned"
+ },
+ {
+  "bannerFromSeries": false,
+  "canEdit": false,
+  "canSetScores": false,
+  "country": "NOR",
+  "currentStages": [],
+  "effectiveOrganizerName": "Bergensligaen",
+  "endDate": "2026-12-29T00:00:00Z",
+  "id": 119,
+  "level": "Level5",
+  "location": "Bergen",
+  "name": "Bergensliga Autumn 2026 #19",
+  "organizerId": 8,
+  "organizerName": "Bergensligaen",
+  "playerCount": 0,
+  "seriesInfo": {
+   "color": "#0f766e",
+   "hasCustomName": false,
+   "number": 19,
+   "seasonId": 3,
+   "seasonLabel": "Autumn 2026",
+   "seriesId": 4,
+   "seriesName": "Bergensliga",
+   "weight": 1
+  },
+  "startDate": "2026-12-29T00:00:00Z",
+  "status": "Planned"
  }
 ]
