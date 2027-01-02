@@ -1070,7 +1070,14 @@
   "canEdit": false,
   "canSetScores": false,
   "country": "LTU",
-  "currentStages": [],
+  "currentStages": [
+   {
+    "name": "PLAYOFF",
+    "playedMatches": 0,
+    "stageId": 504,
+    "totalMatches": 7
+   }
+  ],
   "effectiveOrganizerName": "THC Vilnius",
   "endDate": "2027-01-02T00:00:00Z",
   "id": 79,
